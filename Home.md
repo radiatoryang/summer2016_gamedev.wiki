@@ -3,14 +3,27 @@
 - use your first name / nickname as your username
 - in this class, we will use Slack instead of e-mail
 
-### HOW TO EXPORT WEBGL AND TURN IN HOMEWORK
+### TO TURN IN JOURNALS:
+- click a Journal page (see sidebar to the right) and then click "Edit" button near the top
+- add your response at the bottom, sign it with your name
+
+### HOW TO EXPORT WEBGL AND TURN IN PROJECTS
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
 1. in Unity, switch to WebGL build target, and click "Build" (if WebGL is not enabled, re-install Unity and make sure to also install the WebGL module during installation)
 2. in Windows Explorer or OSX Finder, ZIP the entire folder that Unity produces..... on Windows, right-click on folder and select "Send To >> Compressed Folder"... on Mac OSX, right-click on folder and select "Compress Items"
 3. on itch.io, create a new game; select "HTML" format; upload the ZIP file; change dimensions to 1000 x 800; click "Save" at bottom;
-4. on itch.io, click "view page" or browse to your game's actual page; verify it works, then copy the "Secret Link" at the top and paste it into the wiki for homework
-5. (you can also host your games on your own web server, if you know how to do that)
+4. on itch.io, click "view page" or browse to your game's actual page; verify it works
+5. ... then copy the "Secret Link" URL at the top and paste it into the wiki for homework (or, set it to "Public")
+6. (you can also host your games on your own web server, if you know how to do that)
 
 ***
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
+
+# WEEK 1, due July 11
+- get a GitHub account to turn-in homework
+- sign-up for the class Slack (see link at top of wiki)
+
+## journal 01 https://github.com/radiatoryang/summer2016_gamedev/wiki/Journal-01:-The-Door-Problem,-due-July-11
+
+## build a simple platformer
