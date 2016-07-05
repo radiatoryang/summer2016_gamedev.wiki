@@ -30,7 +30,8 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 - for this week only, use the built-in Unity Standard Assets... in Unity menu bar, go to Assets > Import Package > 2D
 - tune the robot-player's values for a unique "feel" (fast and floaty? heavy? slow and strolling?)
 - import custom sprites to decorate and build your world (you can get sprites at [OpenGameArt.org](http://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=9) ... do not use the Unity Asset Store)
-- design an interesting level with a start, middle, and a finish area... it should last 1-2 minutes
+- design an interesting level with a start, middle, and a finish area... the finish area should have the word "Finish" or something, to know we reached it
+- it should last 1-3 minutes total... do not make it very difficult, treat this like the 1st or 2nd level of a game
 - no custom code or buttons or keys or locked doors, KEEP IT SIMPLE AND SMALL
 - when you are done: export to WebGL, upload to Itch.io, and link to your game below
 
