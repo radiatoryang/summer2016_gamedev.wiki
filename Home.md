@@ -28,7 +28,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 
 ## build a simple platformer
 - tune the robot-player's values for a unique "feel" (fast and floaty? heavy? slow and strolling?)
-- import custom sprites to decorate and build your world (you can get sprites here: http://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=9 ... do not use the Unity Asset Store)
+- import custom sprites to decorate and build your world (you can get sprites at [OpenGameArt.org](http://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=9) ... do not use the Unity Asset Store)
 - design an interesting level with a start, middle, and an end
 - no custom code or buttons or keys or locked doors
 - when you are done: export to WebGL, upload to Itch.io, and link to your game below
