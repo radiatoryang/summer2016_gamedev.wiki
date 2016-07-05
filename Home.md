@@ -23,6 +23,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 # WEEK 1, due July 11
 - get a GitHub account to turn-in homework
 - sign-up for the class Slack (see link at top of wiki)
+- install Photoshop (if you don't have it yet, please tell me so the department can buy you a license for this class)
 
 ## journal 01 https://github.com/radiatoryang/summer2016_gamedev/wiki/Journal-01:-The-Door-Problem,-due-July-11
 
