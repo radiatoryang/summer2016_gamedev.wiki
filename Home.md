@@ -1,6 +1,7 @@
 ### JOIN THE CLASS SLACK: https://summer2016gamedev.slack.com
 - sign-up with your nyu.edu e-mail to get instant access
 - use your first name / nickname as your username
+- in this class, we will use Slack instead of e-mail
 
 ### HOW TO EXPORT WEBGL AND TURN IN HOMEWORK
 0. install Unity, MAKE SURE YOU CHECKBOXED "WebGL Build Support" IN THE INSTALLER! [it looks like this image](https://static1.squarespace.com/static/54a80d12e4b03ccd2a07ba13/t/56ae9001be7b96d398624585/1454280730161/?format=750w)
