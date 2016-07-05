@@ -27,3 +27,14 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ## journal 01 https://github.com/radiatoryang/summer2016_gamedev/wiki/Journal-01:-The-Door-Problem,-due-July-11
 
 ## build a simple platformer
+- tune the robot-player's values for a unique "feel" (fast and floaty? heavy? slow and strolling?)
+- import custom sprites to decorate and build your world (you can get sprites here: http://opengameart.org/art-search-advanced?keys=&field_art_type_tid%5B%5D=9 ... do not use the Unity Asset Store)
+- design an interesting level with a start, middle, and an end
+- no custom code or buttons or keys or locked doors
+- when you are done: export to WebGL, upload to Itch.io, and link to your game below
+
+***
+add links to WebGL pages below here, don't forget to sign your name
+***
+
+- Robert: [insert link here]
