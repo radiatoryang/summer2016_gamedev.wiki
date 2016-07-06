@@ -11,6 +11,7 @@ ADD YOUR RESPONSES BELOW HERE
 
 Robert: this is an example of a great response blah blah blah, add your responses below here (+ SIGN IT WITH YOUR NAME)
 
+***
 Nicholas Primiano:
 
 Liz England describes "AI Programmer," "Gameplay Programmer," and "Systems Release
@@ -39,3 +40,5 @@ used to describe the creation of a top-level plan for a player's interaction
 with a game environment. A game designer is not very concerned with
 implementation but focuses on planning and showing the function of game
 mechanics and aesthetics.
+
+***
