@@ -43,3 +43,4 @@ add links to WebGL pages below here, don't forget to sign your name
 - Robert: [insert link here]
 - Mike (SelfPortrait): https://mikeathal.itch.io/self-portrait?secret=xLLzO7lis2X4qkaVCgd5FQNhAI4
 - Marcus (SelfPortrait): https://mguimaraes42.itch.io/day-1-self-portrait?secret=sAdDaBlPmolSiHYZW3sr3J3lrQ
+- John (SelfPortait): https://herbaltea.itch.io/potg-johnhwang
