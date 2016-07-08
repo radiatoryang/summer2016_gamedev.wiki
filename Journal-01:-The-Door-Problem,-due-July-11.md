@@ -42,3 +42,12 @@ implementation but focuses on planning and showing the function of game
 mechanics and aesthetics.
 
 ***
+
+Brett Moody:
+1. Are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you?
+I was surprised by the quote given to Producer: “Do we need to give everyone those doors or can we save them for a pre-order bonus?”  In the my experience in the film world, the Producer’s role sounds much more like that of the project manager: “I’ll put time on the schedule for people to make doors.” I suppose the producer’s role in game creation has more to do with selling a production than organizing its creation. I was also surprised by the existence of Release Engineer and Tools Programmer. I assumed that both of these roles would be covered by one of the programmers.  I was also surprised by the existence of the UX Researcher. Again, I thought this job would be rolled into another job. On a larger production, I assume that that would be the case. The designer position sounds very appealing to me because I like developing systems and ideas. The writer position sounds appealing as well. The QA tester position seems least appealing to me because it sounds boring.
+2.	Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why?
+Game development is the process of creating the software that enables a player to play a game. This involves writing code that enables mechanics and creating assets that act as aesthetics. You turn the abstract mechanics of the game document into an actual game. Your job is not to create the rules of the game, but to get them to a state in which they can be interacted with by the player.  You need to know asset creation, coding, releasing, debugging, testing, sound design, sound engineering, and many other disciplines. It is difficult because it calls on a huge swath of disciplines.
+3.	How is game development different from game design?
+Game design involves creating the rules and mechanics for a game. It is the “Why?” of game creation. It tends to be more abstract than game development. Game development, by contrast, involves turning those rules into self-sufficient software. It is the “How?” of game creation. It is more technical in nature.
+
