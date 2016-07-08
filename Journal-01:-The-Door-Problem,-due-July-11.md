@@ -44,6 +44,7 @@ mechanics and aesthetics.
 ***
 
 Brett Moody:
+
 1. Are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you?
 I was surprised by the quote given to Producer: “Do we need to give everyone those doors or can we save them for a pre-order bonus?”  In the my experience in the film world, the Producer’s role sounds much more like that of the project manager: “I’ll put time on the schedule for people to make doors.” I suppose the producer’s role in game creation has more to do with selling a production than organizing its creation. I was also surprised by the existence of Release Engineer and Tools Programmer. I assumed that both of these roles would be covered by one of the programmers.  I was also surprised by the existence of the UX Researcher. Again, I thought this job would be rolled into another job. On a larger production, I assume that that would be the case. The designer position sounds very appealing to me because I like developing systems and ideas. The writer position sounds appealing as well. The QA tester position seems least appealing to me because it sounds boring.
 
