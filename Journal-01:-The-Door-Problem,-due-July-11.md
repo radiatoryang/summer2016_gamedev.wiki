@@ -97,3 +97,12 @@ Design is abstract while development is defined.  While designing a game, you're
 
 ***
 
+Olivia Hu
+
+The role Lighter surprised me because it sounds like it is just a part of Environment Artist. I feel similar about FX Artist possibly being a part of Animator. The Environment Artist is my favorite role because it makes art into something interactive, while the Network Programmer sounds like a rather tedious role that has to think about what one player might see while another doesn't and vice versa.
+
+Game development is a process of building a game, and involves skills in many disciplines which makes it a hard task since these areas can be very different and not every person is naturally a master at all of them. To be a game developer you can be just a "developer" who codes and hire people for art, sound, writing, etc, or it's also possible to practice those skills yourself, or create games by using your own strengths.
+
+Game development differs from game design because design is conceptual and more up for discussion and selection rather than creating a working product.
+
+***
