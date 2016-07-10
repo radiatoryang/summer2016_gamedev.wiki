@@ -47,4 +47,4 @@ add links to WebGL pages below here, don't forget to sign your name
 - Rachel (SelfPortrait): https://rachelclayton.itch.io/yungtroll
 
 
--Nicholas Primiano (Platformer) https://nprimiano.itch.io/homework-01-robot-jungle-build1
+* Nicholas Primiano (Platformer) https://nprimiano.itch.io/homework-01-robot-jungle-build1
