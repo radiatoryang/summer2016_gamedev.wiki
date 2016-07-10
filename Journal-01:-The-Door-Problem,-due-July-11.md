@@ -79,3 +79,21 @@ The definition of game development is much broader than that of game design. Gam
 Loren Sosnick
 <p>Both Game Designers and Game Developers have much in common, primarily their need to be well versed in many different fields. Absorbing information from the basic canons a variety of fields; commonly thought of ones such as writing, visual art/communication and coding; to the the less common  psychology, critical theory and engineering. What I believe sets design and development apart is in application. Designers use their knowledge to create the idea they are working on, to make sure the process of creation is well done, interesting and possibly even fulfilling. Developers on the other hand are using the knowledge to communicate to the player the story and controls of the game. This then gives developers an interesting hindering power over the designer, because a game can only be as complicated as the developer can communicate.</p>
  <p>Another part of their commonality is the ability to specialize in knowledge and task. As England points out there are many roles within being a developer. Of those she lists, the ones I like the idea of most are Art Director, Writer, AI programmer, Level Designer, UI designer, Systems Designer and CEO. All of these require a knowledge of human thought and how it is affected by subtle cues from their environment. </p>
+
+***
+Marcus Guimaraes
+
+are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you?
+
+I wasn't so much surprised at any individual role as I was by the sheer number of them.  Each role seemed necessary, that much was obvious, but it's easy to forget just how many of those obvious roles there are.  I'd be good as any of the programmers or engineers.  I don't envy the composer who has to come up with a theme for doors, and I'd also hate to be in charge of revenue as the monetization designer or the producer, or the PR guy or CEO spouting nonsense.
+
+Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why?
+
+Game development is the pipeline that individuals or teams follow to create a game.  Because games take many different forms it's difficult to generalize what it involves, but there's often a design phase followed by a production process that turns the design into something that can be distributed or sold.  Useful skills include design, testing, programming, art, digital media, communication, management...  Although the range of skills you personally need decrease as your team grows.   Each of these skills are highly specialized, and to successfully produce a game you need someone who knows them all.  Because of that, I'd say it's very difficult.
+
+How is game development different from game design?
+
+Design is abstract while development is defined.  While designing a game, you're trying to figure out what elements should be present to make it as good as possible, while development takes those elements and determines how to create and assemble them into a finished product. 
+
+***
+
