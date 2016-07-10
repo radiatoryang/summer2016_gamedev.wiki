@@ -72,3 +72,11 @@ in at least one job like programming, and familiar with the majority of other jo
 Game design is only one of the tasks in game development. It usually means to give the full definition of the game 
 system and introduce the game mechanism. A game designer mainly focus on designing the gaming process, creating
 the certain way for players to interact with the virtual world.
+
+***
+
+1. Some of the development roles that really surprised me were AI Programmer, Core Engine Programmer, Combat Designer, and UI Designer.  I know all of these things are key parts of a video game, but I didn’t know the roles could become so specific.  I figured AI Programmer and Combat Designer would be the same role, UI Designer and Environment artist would be the same role, so on and so forth.  The best role to me sounds like an Audio Engineer.  I’m always intrigued by the various ways audio can be implemented in a game and I think it’s generally underutilized.  The role that sounds the worst to me is legal because I don’t want to be a lawyer and wouldn’t want to deal with litigation.
+
+2. Game development is creating an idea for a game and crafting it into a digital format.  The skills you need to practice include programming, computer art/3D modeling, animation, composing music, recording sounds, narrative storytelling, video editing, law, marketing, finance, and some psychology to help with UX, UI, and level design.  Game development can be very difficult, especially if all of these roles are taken on by one person or even very few people. (NOTE: for simplicity’s sake, this definition is just covering video game development).
+
+3. Game design is coming up with the concepts and ideas for how I game should function (ex. a player needs to jump across the map to reach a goal).  Game development is taking that concept or concepts and building it into a full-fledged experience with art, sounds, and gameplay that is compelling for players.
