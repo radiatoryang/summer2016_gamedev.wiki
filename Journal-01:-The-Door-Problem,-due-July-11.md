@@ -95,3 +95,9 @@ The role of an AI programmer sounds interesting to me. Great implementation of A
 
 3. How is game development different from game design?  
 The definition of game development is much broader than that of game design. Game design only concerns expressing the mechanics and the system of the game world while game development also includes implementation of game design ideas. Game design only deals with problems within the game, but game development involves matters outside the game itself, such as running the game community, avoiding legal issues and localizing the game.
+
+
+
+Loren Sosnick
+<p>Both Game Designers and Game Developers have much in common, primarily their need to be well versed in many different fields. Absorbing information from the basic canons a variety of fields; commonly thought of ones such as writing, visual art/communication and coding; to the the less common  psychology, critical theory and engineering. What I believe sets design and development apart is in application. Designers use their knowledge to create the idea they are working on, to make sure the process of creation is well done, interesting and possibly even fulfilling. Developers on the other hand are using the knowledge to communicate to the player the story and controls of the game. This then gives developers an interesting hindering power over the designer, because a game can only be as complicated as the developer can communicate.</p>
+ <p>Another part of their commonality is the ability to specialize in knowledge and task. As England points out there are many roles within being a developer. Of those she lists, the ones I like the idea of most are Art Director, Writer, AI programmer, Level Designer, UI designer, Systems Designer and CEO. All of these require a knowledge of human thought and how it is affected by subtle cues from their environment. </p>
