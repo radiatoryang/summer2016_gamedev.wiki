@@ -54,3 +54,21 @@ Game development is the process of creating the software that enables a player t
 3.	How is game development different from game design?
 Game design involves creating the rules and mechanics for a game. It is the “Why?” of game creation. It tends to be more abstract than game development. Game development, by contrast, involves turning those rules into self-sufficient software. It is the “How?” of game creation. It is more technical in nature.
 
+***
+
+Ryan Wang:
+
+Release Engineer, Monetization Designer and Tools Programmer are the roles which I did not expect. Personally I
+think their duty overlaps producer, designer and engine designer's. Designer is the most attractive role to me. 
+It means I can build the basic mechanism of the game, which makes the game to the be fun to play. CEO is definitely
+the last role I want to play, because I believe people who need to manage the business could not have time to 
+spend on the making process.
+
+Game development is the process of making a game. It involves a lot of different disciplines, for example 
+programming, digital painting, graphic design, sound composing. It is definitely hard to learn all the skills
+which is required in game development. But as the entry into this industry, a game developer should be experienced
+in at least one job like programming, and familiar with the majority of other jobs.
+
+Game design is only one of the tasks in game development. It usually means to give the full definition of the game 
+system and introduce the game mechanism. A game designer mainly focus on designing the gaming process, creating
+the certain way for players to interact with the virtual world.
