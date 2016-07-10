@@ -75,6 +75,8 @@ the certain way for players to interact with the virtual world.
 
 ***
 
+Mike Thal:
+
 1. Some of the development roles that really surprised me were AI Programmer, Core Engine Programmer, Combat Designer, and UI Designer.  I know all of these things are key parts of a video game, but I didn’t know the roles could become so specific.  I figured AI Programmer and Combat Designer would be the same role, UI Designer and Environment artist would be the same role, so on and so forth.  The best role to me sounds like an Audio Engineer.  I’m always intrigued by the various ways audio can be implemented in a game and I think it’s generally underutilized.  The role that sounds the worst to me is legal because I don’t want to be a lawyer and wouldn’t want to deal with litigation.
 
 2. Game development is creating an idea for a game and crafting it into a digital format.  The skills you need to practice include programming, computer art/3D modeling, animation, composing music, recording sounds, narrative storytelling, video editing, law, marketing, finance, and some psychology to help with UX, UI, and level design.  Game development can be very difficult, especially if all of these roles are taken on by one person or even very few people. (NOTE: for simplicity’s sake, this definition is just covering video game development).
