@@ -87,11 +87,14 @@ Mike Thal:
 Yang Liu:
 
 1.  Are there any dev roles listed there that surprised you? Which sounds the best, and which sounds the worst to you?
+
 The role of an “Audio Engineer” surprises me at first. I did some research and found that AC: Syndicate actually had a “threat indicator” that can decide when to play the combat music and process the appropriate time for that transition. Making this “indicator” is definitely the job of an “Audio Engineer”.
 The role of an AI programmer sounds interesting to me. Great implementation of AI can deliver a unique experience to the player, such as the sense of companionship achieved in The Last of Us. Personally, I think Monetization Designer may be the least appealing job. Monetization is such a hard job. Most games need to be profitable to stay healthy, but if the monetization is poorly done, players will start to complain and the game will start losing potential players.
 
 2. Define "game development"! what does it involve doing? What disciplines or skills do you need to practice to be a game developer? Is it easy or hard, and why?
+
 “Game development” is the whole process of creating a game and keeping it healthy (e.g. monetization, managing a community). It involves developing a concept, designing the mechanics, producing the art works, implementing the design, releasing the game, and pushing future updates. Becoming a game developer requires knowledge about game design, programming, art and music, business management, etc. Game development is absolutely no easy job because of not only its complexity, but also its uncertainty—almost no team knows whether the game they are developing will become a success before shipping but they have to strive for the success.
 
 3. How is game development different from game design?
+
 The definition of game development is much broader than that of game design. Game design only concerns expressing the mechanics and the system of the game world while game development also includes implementation of game design ideas. Game design only deals with problems within the game, but game development involves matters outside the game itself, such as running the game community, avoiding legal issues and localizing the game.
