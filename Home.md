@@ -55,3 +55,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * Aleksei (Platformer): https://pendrill.itch.io/forest-escape?secret=3EnC8OZVKeNUhWAc342d88Mnb1k
 * Mike Thal (Platformer): https://mikeathal.itch.io/robo-city?secret=WVCgAwE8R9v4KExse8toHvm6yXU
 * Marcus Guimaraes (Platformer): https://mguimaraes42.itch.io/domestic-dolphin-dreamland?secret=Eki0jhvASi51M1nceZd67zAo
+* Omar Dirahoui (Platformer): https://omardir.itch.io/platformer-homework?secret=N2IO5CVQGD2BAJKi0AkreRk8mzE
