@@ -64,3 +64,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * Olivia Hu: https://agithahime.itch.io/great-flood
 * Ryan McMahon: https://mcmadness.itch.io/robo-stroll?secret=pcsXB0DLBYewIIel5EcsRB1Ivo
 * Rachel Clayton (Platformer): https://rachelclayton.itch.io/unrustle-my-jimmies
+Brett Moody's 2D Platformer Week One: https://bam547.itch.io/brett-m-2d-platform-week-one?secret=H7Dt9290YPwozI45ROQfFomJ0o
