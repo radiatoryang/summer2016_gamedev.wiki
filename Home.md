@@ -21,13 +21,13 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
 # WEEK 2A, due July 13
-- complete the first 2 pages (both sides) of code handouts... (Variables, Functions, Classes, If() statements)
+- complete the first 2 pages (both sides) of code handouts... (Variables, Functions, Classes, If() statements)... most of the answers are pretty free-form... we will go over it in-class on Wednesday
 
-## DEVELOP: a CYOA Text Adventure
+### DEVELOP: a CYOA Text Adventure
 - complete the 4th page Lab as written, make sure it works
 - once you've completed the lab, replace all the narrative / locations / characters / puzzles with your own! personalize it, be creative, and be SCHOOL-APPROPRIATE
 - in your version, add at least 2 more Rooms and 1 more "Gate"
-- when you are finished, upload links to the WebGL player AND the GitHub repo
+- when you are finished, upload links to the WebGL player AND the GitHub repo below
 
 ***
 add links to WebGL players and GitHub repos below
