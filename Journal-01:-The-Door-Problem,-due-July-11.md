@@ -162,6 +162,12 @@ Game development is different from game design in that it is more practical. Gam
 
 
 ***
+Ryan McMahon:
+
+1.	In general I think I was most surprised by the sheer number of development roles needed to fully form a game. Like a few of my classmates, though, I think some of the roles Liz England lists can be consolidated into a single position. For instance it seems that the monetization designer and producer both control decisions about real-world currency as it relates to the game (I’m considering the idea of “[not] giving everyone those doors” based on pre-order sales a monetary transaction). Or with the QA tester and UX/Usability I would assume that a game development team would have a larger number of QA testers from the get-go and the usability research would be job handled customer support as players play the game–thus making a separate UX/Usability position less necessary.
+2.	Game development involves crafting and connecting each aspect of a game (music, sound effects, artwork, level design, character design, etc.) to form a full experience based on the original blueprint of the game in question. While the breadth and depth of a game (based on things such as complexity of player interaction, game-world expanse, narrative, etc.) somewhat determines the number of skills needed to create the final product (for instance if you had a silent game an audio engineer or composer wouldn’t be needed), in general a vast number of skills is required to develop a game (the least of which may be programming for video game development). Due to these factors game development is quite a difficult undertaking–however, expanding one’s team to include specialists in each field that one’s game required would likely make for a much easier time.
+3.	Game design is the original plan for a game while game development is taking that plan and making it a reality. If game design were drawing up a blueprint for a house, game development would be laying the bricks, configuring the wiring and piping, checking the roof for leaks, and selling the house.
+ 
 
 
 
