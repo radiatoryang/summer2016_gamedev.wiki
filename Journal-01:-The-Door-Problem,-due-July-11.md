@@ -141,4 +141,13 @@ Akash Ravindran:
 2. Game development involves all aspects of the creation of a game. This includes “game design” as well. It encompasses all the conceptual ideas that gave birth to the game, the nuances added to please the players, and finally, it covers the coding and all the other fine details. To be a game developer, the most important trait you should have is passion. If you’re not passionate about the game that you are creating, then you may not make the game reach its full potential. By no means is game development easy. That is why most games are made in teams. By gathering a group of knowledgeable and passionate people, amazing new games can be created. 
 3. “Think before you leap.” In this case, the thinking part would be the game design aspect and the leaping would be the game development. This is because game design has a lot to do with the conceptual half of the game whereas the leaping half is game development. This is the part that involves taking the ideas and turning them into a reality. 
 
+***
+John Hwang
+
+The role that was most intriguing to me was “Tools Programmer” because of how indicative it is of how much customization through coding, or coding in general, goes into making a video game, even down to the customization of the developers’ engine. “Art Director” sounds like the best developer role because of how creative and collaborative the role seems, from giving notes to Concept Artists to relaying ideas with the Creative Director. The worst developer role is Monetization Designer because of how much of an afterthought the position’s work is in the final product of the game.
+Game development is the creation of a video game involving decision-making across all departments, from creative to technical to monetary. Skills needed to become a game developer is communication and collaboration skills, critical thinking, and a sense or understanding of player needs. Because these skills require a lot of time and effort to refine and master, the game developing process can have its difficult and frustrating moments, but the more collaborative and critical thinking the dev team is, the more amount of synergetic moments arise during development.
+While game development is the collaborative process of creative decision making in order to create a final game, game design is the practice of creating the game’s systems, rules, and mechanic in order to create a functioning and enjoyable playing experience. 
+
+***
+
 
