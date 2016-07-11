@@ -152,4 +152,17 @@ While game development is the collaborative process of creative decision making 
 
 ***
 
+Rachel Clayton
+
+The development roles listed in the article didn’t really surprise me. Coming from a film background, I’m used to seeing a bigger project (like a movie or a game) broken down into specific roles. The role that most appeals to me is writer, since I’m most concerned with story in games - and, well, everything. The worst role is definitely anything that has to do with marketing or company PR. 
+
+Game development is the process of taking an idea and turning it into a fully-realized, playable game. It involves making plenty of decisions, so being decisive is an important skill to have. In most cases, it also seems to involve collaboration, so being able to work as a part of a team is another key asset for a game developer. Creativity and persistence are also helpful disciplines when it comes to problem solving, something that I’m sure is a huge part of game development. Like anything, I’m sure game dev can be easy or hard depending on the skills of the individual and the team, but likely falls somewhere in the middle on average. 
+
+Game development is different from game design in that it is more practical. Game designers are concerned with coming up with the ideas and components of a game, whereas developers have to apply these concepts to the game and make them work - or discover that they don’t work at all. 
+
+
+***
+
+
+
 
