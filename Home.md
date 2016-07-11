@@ -45,6 +45,7 @@ add links to WebGL pages below here, don't forget to sign your name
 - Marcus (SelfPortrait): https://mguimaraes42.itch.io/day-1-self-portrait?secret=sAdDaBlPmolSiHYZW3sr3J3lrQ
 - John (SelfPortait): https://herbaltea.itch.io/potg-johnhwang
 - Rachel (SelfPortrait): https://rachelclayton.itch.io/yungtroll
+- Akash Ravindran (SelfPortrait): https://ar3451.itch.io/self-portrait
 
 **
 
