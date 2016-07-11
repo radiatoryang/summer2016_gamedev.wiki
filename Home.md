@@ -63,3 +63,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * Yang Liu (Platformer): https://lykavin.itch.io/robot-in-city
 * Olivia Hu: https://agithahime.itch.io/great-flood
 * Ryan McMahon: https://mcmadness.itch.io/robo-stroll?secret=pcsXB0DLBYewIIel5EcsRB1Ivo
+* Rachel Clayton (Platformer): https://rachelclayton.itch.io/unrustle-my-jimmies
