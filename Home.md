@@ -59,3 +59,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * Omar Dirahoui (Platformer): https://omardir.itch.io/platformer-homework?secret=N2IO5CVQGD2BAJKi0AkreRk8mzE
 * Ryan Wang (Platformer): https://foranswer.itch.io/2d-platformer-practice
 * Akash Ravindran (Platformer): https://ar3451.itch.io/cube-runner
+* John Hwang (Platformer): https://herbaltea.itch.io/find-juni
