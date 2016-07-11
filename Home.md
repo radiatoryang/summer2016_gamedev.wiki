@@ -60,3 +60,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * Ryan Wang (Platformer): https://foranswer.itch.io/2d-platformer-practice
 * Akash Ravindran (Platformer): https://ar3451.itch.io/cube-runner
 * John Hwang (Platformer): https://herbaltea.itch.io/find-juni
+* Yang Liu (Platformer): https://lykavin.itch.io/robot-in-city
