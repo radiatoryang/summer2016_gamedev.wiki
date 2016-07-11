@@ -20,6 +20,30 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 2A, due July 13
+- complete the first 2 pages (both sides) of code handouts... (Variables, Functions, Classes, If() statements)
+
+## DEVELOP: a CYOA Text Adventure
+- complete the 4th page Lab as written, make sure it works
+- once you've completed the lab, replace all the narrative / locations / characters / puzzles with your own! personalize it, be creative, and be SCHOOL-APPROPRIATE
+- in your version, add at least 2 more Rooms and 1 more "Gate"
+- when you are finished, upload links to the WebGL player AND the GitHub repo
+
+***
+add links to WebGL players and GitHub repos below
+***
+
+
+
+
+
+
+
+
+
+***
+***
+
 # WEEK 1, due July 11
 - get a GitHub account to turn-in homework
 - sign-up for the class Slack (see link at top of wiki)
