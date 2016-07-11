@@ -62,3 +62,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * John Hwang (Platformer): https://herbaltea.itch.io/find-juni
 * Yang Liu (Platformer): https://lykavin.itch.io/robot-in-city
 * Olivia Hu: https://agithahime.itch.io/great-flood
+* Ryan McMahon: https://mcmadness.itch.io/robo-stroll?secret=pcsXB0DLBYewIIel5EcsRB1Ivo
