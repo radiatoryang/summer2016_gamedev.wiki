@@ -41,7 +41,7 @@ add links to WebGL pages below here, don't forget to sign your name
 ***
 
 - Robert: [insert link here]
-- Mike (SelfPortrait): https://mikeathal.itch.io/self-portrait?secret=xLLzO7lis2X4qkaVCgd5FQNhAI4
+- Mike Thal (SelfPortrait): https://mikeathal.itch.io/self-portrait?secret=xLLzO7lis2X4qkaVCgd5FQNhAI4
 - Marcus (SelfPortrait): https://mguimaraes42.itch.io/day-1-self-portrait?secret=sAdDaBlPmolSiHYZW3sr3J3lrQ
 - John (SelfPortait): https://herbaltea.itch.io/potg-johnhwang
 - Rachel (SelfPortrait): https://rachelclayton.itch.io/yungtroll
@@ -50,3 +50,4 @@ add links to WebGL pages below here, don't forget to sign your name
 * Nicholas Primiano (Platformer) https://nprimiano.itch.io/homework-01-robot-jungle-build1
  Loren Platformer https://cuteandscary13.itch.io/a-lab-rat-in-wonderland?secret=yTLpAFNjrVrYWWBL2lH0F2KO2jY
 * Aleksei (Platformer): https://pendrill.itch.io/forest-escape?secret=3EnC8OZVKeNUhWAc342d88Mnb1k
+* Mike Thal (Platformer): https://mikeathal.itch.io/robo-city?secret=WVCgAwE8R9v4KExse8toHvm6yXU
