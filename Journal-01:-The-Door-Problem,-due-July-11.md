@@ -145,7 +145,9 @@ Akash Ravindran:
 John Hwang
 
 The role that was most intriguing to me was “Tools Programmer” because of how indicative it is of how much customization through coding, or coding in general, goes into making a video game, even down to the customization of the developers’ engine. “Art Director” sounds like the best developer role because of how creative and collaborative the role seems, from giving notes to Concept Artists to relaying ideas with the Creative Director. The worst developer role is Monetization Designer because of how much of an afterthought the position’s work is in the final product of the game.
+
 Game development is the creation of a video game involving decision-making across all departments, from creative to technical to monetary. Skills needed to become a game developer is communication and collaboration skills, critical thinking, and a sense or understanding of player needs. Because these skills require a lot of time and effort to refine and master, the game developing process can have its difficult and frustrating moments, but the more collaborative and critical thinking the dev team is, the more amount of synergetic moments arise during development.
+
 While game development is the collaborative process of creative decision making in order to create a final game, game design is the practice of creating the game’s systems, rules, and mechanic in order to create a functioning and enjoyable playing experience. 
 
 ***
