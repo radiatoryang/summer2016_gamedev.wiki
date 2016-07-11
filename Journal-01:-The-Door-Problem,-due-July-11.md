@@ -34,6 +34,14 @@ Game design involves creating the rules and mechanics for a game. It is the “W
 
 ***
 
+Ilan T:
+The role that I didn't expect to be on the list was the CEO. Though it didn't surprise me that one existed, it did surprise me that that particular role made the list since from the reading itself, it doesn't seem like the CEO put as much effort into the making of the door than the rest of the roles. Out of the mentioned people, PR sounded like the worst job since every single other employee's problem, as well as the customer's problems, are always going to circulate through the PR position at some point if it can't be fixed in a timely manner (which, for many customers, is all the time). The best role is creative director because that is essentially the job I am aiming for at some point down the line.
+
+Game development is the computing area of the creative process of making a game. It is the word that describes how all the code, visual assets, as well as sound like music and weaponry sound files, etc., are melded into a single entity. Knowing every skill that goes into making a game is a difficult challenge to accomplish, but some of the most common include, coding, art asset creation such as modeling. Though they are difficult to learn, putting much of these skills into practice depends on the individual, with some finding it easier because of certain talents for instance. 
+
+Game design focuses on what the game developers need to create, especially whether or not the time spent is worth the cost. Game design creates the concepts that must be translated into code and software-- a job that is always in use as the developers realize there may be issues creating certain assets or mechanics. 
+
+
 Ryan Wang:
 
 Release Engineer, Monetization Designer and Tools Programmer are the roles which I did not expect. Personally I
