@@ -133,3 +133,12 @@ Game development is creating aspect of a game which involves the technical side 
 3.
 The difference between game design and game development is game design in focus on the overall design of the game what is it how does it play what is it about, while game development is taking all these ideas and putting them into action making the levels and character building, controls and just building the design and testing the game.
 
+***
+
+Akash Ravindran:
+
+1. Liz England lists some roles that could have been combined to cover the same task. It seemed to me that she just needed to find a way to diversify the game design industry as much as she could. For example, I feel as though the titles of Sound Designer and the Composer could be combined or interchanged for their roles are very similar. The best role is obviously that of the CEO. Who wouldn’t want his job to merely be “showing appreciation?” The worst role would probably be that of the fx artist. I feel as though the job of the fx artist can be split up and done by several other members of the staff easily.
+2. Game development involves all aspects of the creation of a game. This includes “game design” as well. It encompasses all the conceptual ideas that gave birth to the game, the nuances added to please the players, and finally, it covers the coding and all the other fine details. To be a game developer, the most important trait you should have is passion. If you’re not passionate about the game that you are creating, then you may not make the game reach its full potential. By no means is game development easy. That is why most games are made in teams. By gathering a group of knowledgeable and passionate people, amazing new games can be created. 
+3. “Think before you leap.” In this case, the thinking part would be the game design aspect and the leaping would be the game development. This is because game design has a lot to do with the conceptual half of the game whereas the leaping half is game development. This is the part that involves taking the ideas and turning them into a reality. 
+
+
