@@ -46,6 +46,7 @@ add links to WebGL pages below here, don't forget to sign your name
 - John (SelfPortait): https://herbaltea.itch.io/potg-johnhwang
 - Rachel (SelfPortrait): https://rachelclayton.itch.io/yungtroll
 
+Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 
 * Nicholas Primiano (Platformer) https://nprimiano.itch.io/homework-01-robot-jungle-final
  Loren Platformer https://cuteandscary13.itch.io/a-lab-rat-in-wonderland?secret=yTLpAFNjrVrYWWBL2lH0F2KO2jY
