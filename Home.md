@@ -32,8 +32,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 add links to WebGL players and GitHub repos below
 ***
-Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIwIW5iaFZPak
-                  https://github.com/mzguimaraes/GameDevProj2
+Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIwIW5iaFZPak ; https://github.com/mzguimaraes/GameDevProj2
 
 
 
