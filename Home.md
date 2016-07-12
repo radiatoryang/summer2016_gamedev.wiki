@@ -36,7 +36,7 @@ add links to WebGL players and GitHub repos below
 Nicholas Primiano:
 <p>https://nprimiano.itch.io/homwork-03-spooky-hallway</p>
 <p>https://github.com/nicholasprimiano/week02TextAdventureHomework<p/>
-<br>
+
 
 
 Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIwIW5iaFZPak ; https://github.com/mzguimaraes/GameDevProj2
