@@ -43,8 +43,7 @@ Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIw
 
 
 
-Mike Thal: https://mikeathal.itch.io/time-travel-text-adventure?secret=uQZbfn3kPINJQR3J2DEpWRc
-           https://github.com/mikeathal/Week02TextAdventure
+* Mike Thal: https://mikeathal.itch.io/time-travel-text-adventure?secret=uQZbfn3kPINJQR3J2DEpWRc and https://github.com/mikeathal/Week02TextAdventure
 
 
 
