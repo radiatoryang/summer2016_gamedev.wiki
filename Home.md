@@ -45,7 +45,9 @@ Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIw
 
 * Mike Thal: https://mikeathal.itch.io/time-travel-text-adventure?secret=uQZbfn3kPINJQR3J2DEpWRc and https://github.com/mikeathal/Week02TextAdventure
 
-
+Loren Sosnick
+<p>https://github.com/CuteandScary13/textAdventure.git</p>
+<p> https://cuteandscary13.itch.io/the-hunt-a-text-adventure?secret=8ERbxF05JAHoqQ9DEZcMFn8lt4</p>
 
 
 
