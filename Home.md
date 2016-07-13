@@ -49,6 +49,7 @@ https://seldkam.itch.io/textheist
 https://github.com/livperspective/textAdventure
 
 * Brett Moody: https://bam547.itch.io/bretts-text-adventure-pyramid-hw?secret=r7jpoe4KfXHHtR4p3F1a6NB3Rw
+https://github.com/bam4/GameDev_Class_2_TextAdventure
 
 Rachel Clayton: https://rachelclayton.itch.io/inside-the-computer
 https://github.com/RachelClayton/TextAdventure
