@@ -60,6 +60,8 @@ https://github.com/Pendrill/Week2TextAdventure
 * Omar Dirahoui: https://omardir.itch.io/survival-text-game?secret=FFoq18z2UazvweXnE4t6FdXDGM
 https://github.com/Tonic720/Text_Adventure
 
+Varsha Prem: https://github.com/ksai00/texteditor/tree/master/Assets/scripts
+
 
 
 
@@ -112,3 +114,4 @@ Ilan T. (Platformer) https://seldkam.itch.io/ocean-exploration
 * Ryan McMahon: https://mcmadness.itch.io/robo-stroll?secret=pcsXB0DLBYewIIel5EcsRB1Ivo
 * Rachel Clayton (Platformer): https://rachelclayton.itch.io/unrustle-my-jimmies
 * Brett Moody's 2D Platformer Week One: https://bam547.itch.io/brett-m-2d-platform-week-one?secret=H7Dt9290YPwozI45ROQfFomJ0o
+* Varsha Prem (Platformer): https://ksai.itch.io/galaxyplatformer
