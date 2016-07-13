@@ -33,22 +33,13 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to WebGL players and GitHub repos below
 ***
 
-Nicholas Primiano:
-<p>https://nprimiano.itch.io/homwork-03-spooky-hallway</p>
-<p>https://github.com/nicholasprimiano/week02TextAdventureHomework<p/>
-
-
+* Nicholas Primiano: https://nprimiano.itch.io/homwork-03-spooky-hallway ... https://github.com/nicholasprimiano/week02TextAdventureHomework
 
 Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIwIW5iaFZPak ; https://github.com/mzguimaraes/GameDevProj2
 
-
-
 * Mike Thal: https://mikeathal.itch.io/time-travel-text-adventure?secret=uQZbfn3kPINJQR3J2DEpWRc and https://github.com/mikeathal/Week02TextAdventure
 
-<p>Loren Sosnick</p>
-<p>https://github.com/CuteandScary13/textAdventure.git</p>
-<p> https://cuteandscary13.itch.io/the-hunt-a-text-adventure?secret=8ERbxF05JAHoqQ9DEZcMFn8lt4</p>
-
+* Loren Sosnick: https://github.com/CuteandScary13/textAdventure.git // https://cuteandscary13.itch.io/the-hunt-a-text-adventure?secret=8ERbxF05JAHoqQ9DEZcMFn8lt4
 
 *Olivia Hu: https://agithahime.itch.io/the-princess-in-the-tower
 https://github.com/livperspective/textAdventure
