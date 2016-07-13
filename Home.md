@@ -50,8 +50,6 @@ https://github.com/RachelClayton/TextAdventure
 Aleksei Waddington: https://pendrill.itch.io/clue?secret=ISQt6K4pMTpughGX9akJfRJuSQ
 https://github.com/Pendrill/Week2TextAdventure
 
-Omar Dirahoui: https://omardir.itch.io/survival-text-game?secret=FFoq18z2UazvweXnE4t6FdXDGM
-https://github.com/Tonic720/Text_Adventure 
 
 
 ***
