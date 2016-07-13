@@ -53,6 +53,9 @@ Marcus Guimaraes: https://mguimaraes42.itch.io/weebhotel?secret=sdnOLO9HZKVEOuIw
 *Olivia Hu: https://agithahime.itch.io/the-princess-in-the-tower
 https://github.com/livperspective/textAdventure
 
+Rachel Clayton: https://rachelclayton.itch.io/inside-the-computer
+https://github.com/RachelClayton/TextAdventure
+
 
 ***
 ***
