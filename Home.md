@@ -20,6 +20,19 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 2B, due July 18
+- complete the Vector Math handout (both sides) to the best of your ability
+- complete your small 2D Treasure Hunt game (keep it small, only 1-2 minutes long!)
+
+***
+add links to your WebGL player / links to your GitHub repo
+***
+
+
+
+***
+***
+
 # WEEK 2A, due July 13
 - complete the first 2 pages (both sides) of code handouts... (Variables, Functions, Classes, If() statements)... most of the answers are pretty free-form... we will go over it in-class on Wednesday
 
