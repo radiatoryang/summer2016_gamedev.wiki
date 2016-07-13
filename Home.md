@@ -56,6 +56,9 @@ https://github.com/livperspective/textAdventure
 Rachel Clayton: https://rachelclayton.itch.io/inside-the-computer
 https://github.com/RachelClayton/TextAdventure
 
+Aleksei Waddington: https://pendrill.itch.io/clue?secret=ISQt6K4pMTpughGX9akJfRJuSQ
+https://github.com/Pendrill/Week2TextAdventure
+
 
 ***
 ***
