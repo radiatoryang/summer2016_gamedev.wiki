@@ -48,6 +48,8 @@ https://seldkam.itch.io/textheist
 *Olivia Hu: https://agithahime.itch.io/the-princess-in-the-tower
 https://github.com/livperspective/textAdventure
 
+* Brett Moody: https://bam547.itch.io/bretts-pyramid-text-adventure?secret=pEmyWxmcrQfEj9GG2BaQRrXROIo
+
 Rachel Clayton: https://rachelclayton.itch.io/inside-the-computer
 https://github.com/RachelClayton/TextAdventure
 
