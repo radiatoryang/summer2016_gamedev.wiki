@@ -80,7 +80,8 @@ https://github.com/mcmadness/TextAdventure
 
 Ryan Wang: https://github.com/ywang13/gamedev_week02_TextAdventure https://foranswer.itch.io/textadventure-practice
 
-
+* Yang Liu: https://lykavin.itch.io/space-cowboy?secret=qzhRmO3yDQIoNU4Kyxsd7jCWPc
+https://github.com/GhostatSpirit/Week02TextAdventure
 
 ***
 ***
