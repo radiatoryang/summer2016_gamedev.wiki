@@ -78,6 +78,8 @@ Varsha Prem: https://github.com/ksai00/texteditor/tree/master/Assets/scripts
 Ryan McMahon: https://mcmadness.itch.io/mom-can-i-please-buy-overwatch?secret=W81Pb2SvbA7h6quOe2m3Ak9p1g
 https://github.com/mcmadness/TextAdventure
 
+Ryan Wang: https://github.com/ywang13/gamedev_week02_TextAdventure https://foranswer.itch.io/textadventure-practice
+
 
 
 ***
