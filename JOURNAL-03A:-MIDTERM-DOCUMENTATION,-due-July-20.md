@@ -111,3 +111,30 @@ Response 3:
 
 Response 4:
 * By Monday I'll have the bomb mechanic as well as a longer and improved map.  I'll also redesign the player sprite and background to clarify that it is top-down, and I'll create a start screen and a controls screen.
+
+***
+### Yang
+####Response 1: (Yang's prototype) 
+- Art is good, but makes the game looks like a platformer
+- Maze is well designed
+- Background music fits
+- Bad background picture
+- Direction is unclear, hard to navigate
+- NPC Behaviors after reaching the goal is undefined
+
+####Response 2: (Yang's prototype)
+- Communicate directions better
+- Redo player's sprite to be top-down
+- Change background picture
+- Add a bomb to break the door open
+
+####Response 3: (Modifying Marcus's prototype)
+Things to do before Wednesday:
+- Modify the game map
+- Implement throwing discs using prototype prefabs(using mouse position?)
+- Implement disc dead zones(movable?)
+
+####Response 4: (Modifying Marcus's prototype)
+Things to do before next Monday:
+- Polish the game map(it is time-consuming)
+- Maybe add some enemies?
