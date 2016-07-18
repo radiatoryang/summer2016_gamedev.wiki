@@ -34,6 +34,8 @@ John, Akash</pre>
 ### midterm project: PROJECT SWAP
 - you will be assigned a partner... and you will finish each others' games
 
+## COMPLETE JOURNAL 3A AS YOUR MIDTERM PLANNING / DOCUMENTATION 
+
 ### technical requirements
 - add 1 new game mechanic (a repeated player interaction other than standard movement)... e.g. push a physics object, throw a frisbee, turn non-solid, turn invisible, fly... etc.
 - modify / improve / replace at least 50% of the existing art, add new art
