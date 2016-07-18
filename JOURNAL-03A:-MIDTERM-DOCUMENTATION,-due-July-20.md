@@ -1,13 +1,3 @@
-partners:
-Mike, Ryan McMahon
-Brett, Ilan
-Omar, Olivia
-Nick, Ryan Wang
-Aleksei, Loren
-Rachel, Varsha
-Marcus, Yang Liu
-John, Akash
-
 # JOURNAL 3A: midterm briefing and documentation
 
 talk with your partner and, together, answer the following questions about your new project (~50+ words per response)
