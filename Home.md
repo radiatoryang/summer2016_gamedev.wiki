@@ -41,8 +41,8 @@ Nicholas Primiano
 <p>https://github.com/mzguimaraes/TreasureHunt/tree/master/Assets<p>
 
 * Aleksei Waddington
-https://pendrill.itch.io/mamie?secret=q0eA4V7MWDdpc7OgVSQgz4Ww08
-https://github.com/Pendrill/Week2TreasureHunt
+<p>https://pendrill.itch.io/mamie?secret=q0eA4V7MWDdpc7OgVSQgz4Ww08<p>
+<p>https://github.com/Pendrill/Week2TreasureHunt<p>
 ***
 ***
 
