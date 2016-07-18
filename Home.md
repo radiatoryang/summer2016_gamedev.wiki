@@ -53,6 +53,10 @@ Nicholas Primiano
 https://rachelclayton.itch.io/subtle-metaphor-find-meaning
 https://github.com/RachelClayton/Treasure-Hunt
 
+* Yang Liu
+<p>https://lykavin.itch.io/ninja-wants-sushi
+<p>https://github.com/GhostatSpirit/Week02FindTreasure
+
 ***
 ***
 
