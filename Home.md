@@ -46,7 +46,7 @@ Nicholas Primiano
 
 * Brett Moody (Looking for Republican Candidate [Text past the Cruz section is not working.])
 
-https://bam547.itch.io/treasure-hunt-d4
+https://bam547.itch.io/republican-candidate-treasure-hunt
 
 * Ryan Wang
 <p>https://foranswer.itch.io/treasurehuntinggamepractice
