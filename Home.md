@@ -36,6 +36,9 @@ Nicholas Primiano
 <p>https://mikeathal.itch.io/dungeon-treasure-hunt<p>
 <p>https://github.com/mikeathal/Week02bAdventure<p>
 
+* Marcus Guimaraes
+<p>https://mguimaraes42.itch.io/tronsure-hunt?secret=xvxwlv4oqW0mnHDuGgzn6bNDsxk<p>
+<p>https://github.com/mzguimaraes/TreasureHunt/tree/master/Assets<p>
 ***
 ***
 
