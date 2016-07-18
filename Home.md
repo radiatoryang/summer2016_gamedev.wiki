@@ -57,7 +57,7 @@ https://github.com/RachelClayton/Treasure-Hunt
 <p>https://lykavin.itch.io/ninja-wants-sushi
 <p>https://github.com/GhostatSpirit/Week02FindTreasure
 
-* Olivia Hu
+Olivia Hu
 <p>https://agithahime.itch.io/vaporeon-in-central-park</p>
 <p>https://github.com/livperspective/treasureHunt</p>
 
