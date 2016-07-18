@@ -47,6 +47,10 @@ Nicholas Primiano
 * Ryan Wang
 <p>https://foranswer.itch.io/treasurehuntinggamepractice
 <p>https://github.com/ywang13/TreasureHuntingGame
+
+* Rachel Clayton
+https://rachelclayton.itch.io/subtle-metaphor-find-meaning
+git@github.com:RachelClayton/Treasure-Hunt.git
 ***
 ***
 
