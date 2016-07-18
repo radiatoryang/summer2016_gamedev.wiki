@@ -9,7 +9,7 @@ talk with your partner and, together, answer the following questions about your 
 ###2. TECHNICAL WALKTHROUGH
 - the original developer should COMMIT AND PUSH EVERYTHING and then STOP WORKING ON THIS PROJECT
 - the original developer should do a "technical walkthrough" with the new developer... talk them through your scene structure and your codebase, and explain what each script does, and what each gameobject does
-- the new developer should go to the original github repo and "FORK" ON GITHUB a new clone of the repo to their github account (click the big button "Fork"), then you Clone it in SourceTree
+- the new developer should go to the original github repo and "FORK" ON GITHUB a new clone of the repo to their github account (click the big button "Fork" in the upper-right corner), then you Clone it in SourceTree
 
 ###3: WRITE OUT A DEVELOPMENT PLAN
 - RESPONSE 3: what do you aim to have done by Wednesday? why are you prioritizing those tasks?
