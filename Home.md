@@ -58,8 +58,8 @@ https://github.com/RachelClayton/Treasure-Hunt
 <p>https://github.com/GhostatSpirit/Week02FindTreasure
 
 * Olivia Hu
-https://agithahime.itch.io/vaporeon-in-central-park
-https://github.com/livperspective/treasureHunt
+<p>https://agithahime.itch.io/vaporeon-in-central-park
+https://github.com/livperspective/treasureHunt</p>
 
 ***
 ***
