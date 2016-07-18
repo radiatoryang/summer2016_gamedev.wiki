@@ -43,6 +43,10 @@ Nicholas Primiano
 * Aleksei Waddington
 <p>https://pendrill.itch.io/mamie?secret=q0eA4V7MWDdpc7OgVSQgz4Ww08<p>
 <p>https://github.com/Pendrill/Week2TreasureHunt<p>
+
+* Ryan Wang
+<p>https://foranswer.itch.io/treasurehuntinggamepractice
+<p>https://github.com/ywang13/TreasureHuntingGame
 ***
 ***
 
