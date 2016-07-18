@@ -46,41 +46,43 @@ Varsha: I hope to have a polished game that is true to the theme. I plan to make
 ***
 
 Mike and Ryan
-•	RESPONSE 1: In your opinion, what is each prototype's strengths and weaknesses?
-o	Strengths:
-♣	The design with four halls and 6 doors in each hall is really clever.  It lends the game to more exploration.
-♣	The hint text is pretty funny.
-♣	The help/how to play text at the beginning is implemented into the main gameplay.
-o	Weaknesses:
-♣	The game doesn’t currently work in Unity, but Ryan is going to re-upload it to GitHub.
-♣	The game doesn’t have a background.
-♣	Code for hints may need some work, but it’s still usable.
-♣	The player sometimes gets stuck on walls.
-♣	The player sometimes moves on top of hint characters and doors, but sometimes passes under them.
-♣	A sound effect for knocking would provide useful player feedback.
 
-•	RESPONSE 2: in both of your opinions, what does each game need? what could the new mechanic be?
-o	What does this need
-♣	The game needs some new art specifically on the background.
-♣	New music that fits better might be great too, perhaps it can be a sound zone at the party.
-♣	A second pass on layering.
-♣	A second pass on wall/player interactions
-♣	A sound effect for knocking
-♣	Start/How to play screen.
-o	New Mechanic
-♣	Phasing through walls for a limited amount of time fits well with one of the hint quotes.  (I’ll have to be careful not to make all the walls phasable so that the player doesn’t get stuck outside the confines of the game).
+1. In both of your opinions, what is each prototype's strengths and weaknesses?
+Mike on Ryan's Strengths:
+* The design with four halls and 6 doors in each hall is really clever.  It lends the game to more exploration.
+* The hint text is pretty funny.
+* The help/how to play text at the beginning is implemented into the main gameplay.
+Mike on Ryan's Weaknesses:
+* The game doesn’t currently work in Unity, but Ryan is going to re-upload it to GitHub.
+* The game doesn’t have a background.
+* Code for hints may need some work, but it’s still usable.
+* The player sometimes gets stuck on walls.
+* The player sometimes moves on top of hint characters and doors, but sometimes passes under them.
+* A sound effect for knocking would provide useful player feedback.
 
-•	RESPONSE 3: what do you aim to have done by Wednesday? why are you prioritizing those tasks?
-o	Second pass on Layering
-o	Background art
-o	Knocking SFX
+2. In both of your opinions, what does each game need? what could the new mechanic be?
+Mike on What Ryan's Game Needs:
+* The game needs some new art, specifically for the background.
+* New music that fits better might be great too. Perhaps there can be a sound zone at the party.
+* A second pass on layering.
+* A second pass on wall/player interactions
+* A sound effect for knocking
+* Start/How to play screen.
+* New Mechanic - Phasing through walls for a limited amount of time fits well with one of the hint quotes.  (I’ll have to be careful not to make all the walls phasable so that the player doesn’t get stuck outside the confines of the game).
 
-•	RESPONSE 4: what do you aim to have done for next Monday? will you have time to do all that?
-o	Start/How to Play Screen
-o	Second pass on wall/player interactions
-o	Adjusting how the hints appear on screen
-o	New Music
-o       Sound Zone (time permitting)
+3. What do you aim to have done by Wednesday? why are you prioritizing those tasks?
+Mike on Ryan's Game:
+* Start/How to Play Screen
+* Second pass on Layering
+* Second pass on wall/player interactions
+I'm prioritizing these tasks to make the game a little less buggy and meet project requirements
+
+4. What do you aim to have done for next Monday? will you have time to do all that?
+* Knocking SFX
+* Background art
+* Adjusting how the hints appear on screen
+* New Music
+* Sound Zone at Party (time permitting)
 
 ***
 Marcus Guimaraes:
