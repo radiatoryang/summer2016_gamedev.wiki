@@ -32,6 +32,10 @@ Nicholas Primiano
 <p>https://nprimiano.itch.io/homework-03-arrow</p>
 <p>https://github.com/nicholasprimiano/Week02_Arrow</p>
 
+* Mike Thal
+<p>https://mikeathal.itch.io/dungeon-treasure-hunt<p>
+<p>https://github.com/mikeathal/Week02bAdventure<p>
+
 ***
 ***
 
