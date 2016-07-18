@@ -81,3 +81,31 @@ o	Second pass on wall/player interactions
 o	Adjusting how the hints appear on screen
 o	New Music
 o       Sound Zone (time permitting)
+
+***
+Marcus Guimaraes:
+
+(responses 1 and 2 are for my prototype that Yang and Brett will be revising)
+
+Response 1: 
+* Blank background works
+* Theme unclear
+* Feels like a platformer
+* Art is iffy
+* Good pixel art
+* Key unclear
+
+Response 2:
+* Retheme it, make it about something else (maybe)
+* Make it more TRON themed, add lightcycles etc
+* Polish art
+* add enemies to fight (lots of work)
+* push key to gate to unlock
+* add deadzones/health mechanic
+* maybe a deadzone for the disc
+
+Response 3:
+* By Wednesday I aim to have the bomb mechanic implemented.  I'm prioritizing this because it's the most important new feature and it will affect how I add to the map to hit the length requirement.
+
+Response 4:
+* By Monday I'll have the bomb mechanic as well as a longer and improved map.  I'll also redesign the player sprite and background to clarify that it is top-down, and I'll create a start screen and a controls screen.
