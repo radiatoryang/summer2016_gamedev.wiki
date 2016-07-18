@@ -50,7 +50,8 @@ Nicholas Primiano
 
 * Rachel Clayton
 https://rachelclayton.itch.io/subtle-metaphor-find-meaning
-git@github.com:RachelClayton/Treasure-Hunt.git
+https://github.com/RachelClayton/Treasure-Hunt
+
 ***
 ***
 
