@@ -20,6 +20,44 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 3A, due July 20
+<pre>partners:
+Mike, Ryan McMahon
+Brett, Ilan
+Omar, Olivia
+Nick, Ryan Wang
+Aleksei, Loren
+Rachel, Varsha
+Marcus, Yang Liu
+John, Akash</pre>
+
+### midterm project: PROJECT SWAP
+- you will be assigned a partner... and you will finish each others' games
+
+### technical requirements
+- add 1 new game mechanic (a repeated player interaction other than standard movement)... e.g. push a physics object, throw a frisbee, turn non-solid, turn invisible, fly... etc.
+- modify / improve / replace at least 50% of the existing art, add new art
+- make the game about 1-2 minutes longer
+- add a start screen and "how to play" controls screen (we'll learn how on Wednesday)
+
+### technical constraints
+- should be relatively stable and bug-free
+- you cannot delete everything and start from scratch
+- you cannot change the game theme to be totally unrelated
+- ideally, make the game better, not worse
+
+### why?
+- learn to separate your work from yourself, learn to get over yourself (sometimes)
+- practice github forking
+- get to know a classmate better
+- look at someone else's code / scenes / projects
+- it's fun to work on someone else's stuff
+
+***
+link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesday, but be ready to show your progress)
+***
+
+
 # WEEK 2B, due July 18
 - complete the Vector Math handout (both sides) to the best of your ability
 - complete your small 2D Treasure Hunt game (keep it small, only 1-2 minutes long!)
