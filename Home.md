@@ -60,6 +60,10 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 ***
 
 
+
+***
+***
+
 # WEEK 2B, due July 18
 - complete the Vector Math handout (both sides) to the best of your ability
 - complete your small 2D Treasure Hunt game (keep it small, only 1-2 minutes long!)
