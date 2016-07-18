@@ -44,7 +44,7 @@ Nicholas Primiano
 <p>https://pendrill.itch.io/mamie?secret=q0eA4V7MWDdpc7OgVSQgz4Ww08<p>
 <p>https://github.com/Pendrill/Week2TreasureHunt<p>
 
-* Brett Moody (Looking for Republican Candidate)
+* Brett Moody (Looking for Republican Candidate [Text past the Cruz section is not working.])
 
 https://bam547.itch.io/treasure-hunt-d4
 
