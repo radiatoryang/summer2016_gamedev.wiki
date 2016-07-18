@@ -34,7 +34,7 @@ John, Akash</pre>
 ### midterm project: PROJECT SWAP
 - you will be assigned a partner... and you will finish each others' games
 
-## COMPLETE JOURNAL 3A AS YOUR MIDTERM PLANNING / DOCUMENTATION 
+## COMPLETE JOURNAL 3A AS YOUR MIDTERM PLANNING / DOCUMENTATION https://github.com/radiatoryang/summer2016_gamedev/wiki/JOURNAL-03A:-MIDTERM-DOCUMENTATION,-due-July-20
 
 ### technical requirements
 - add 1 new game mechanic (a repeated player interaction other than standard movement)... e.g. push a physics object, throw a frisbee, turn non-solid, turn invisible, fly... etc.
