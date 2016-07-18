@@ -47,7 +47,7 @@ Varsha: I hope to have a polished game that is true to the theme. I plan to make
 
 Mike and Ryan
 
-1. In both of your opinions, what is each prototype's strengths and weaknesses?
+1: In both of your opinions, what is each prototype's strengths and weaknesses?
 Mike on Ryan's Strengths:
 * The design with four halls and 6 doors in each hall is really clever.  It lends the game to more exploration.
 * The hint text is pretty funny.
@@ -60,7 +60,7 @@ Mike on Ryan's Weaknesses:
 * The player sometimes moves on top of hint characters and doors, but sometimes passes under them.
 * A sound effect for knocking would provide useful player feedback.
 
-2. In both of your opinions, what does each game need? what could the new mechanic be?
+2: In both of your opinions, what does each game need? what could the new mechanic be?
 Mike on What Ryan's Game Needs:
 * The game needs some new art, specifically for the background.
 * New music that fits better might be great too. Perhaps there can be a sound zone at the party.
@@ -70,14 +70,14 @@ Mike on What Ryan's Game Needs:
 * Start/How to play screen.
 * New Mechanic - Phasing through walls for a limited amount of time fits well with one of the hint quotes.  (I’ll have to be careful not to make all the walls phasable so that the player doesn’t get stuck outside the confines of the game).
 
-3. What do you aim to have done by Wednesday? why are you prioritizing those tasks?
+3: What do you aim to have done by Wednesday? why are you prioritizing those tasks?
 Mike on Ryan's Game:
 * Start/How to Play Screen
 * Second pass on Layering
 * Second pass on wall/player interactions
 I'm prioritizing these tasks to make the game a little less buggy and meet project requirements
 
-4. What do you aim to have done for next Monday? will you have time to do all that?
+4: What do you aim to have done for next Monday? will you have time to do all that?
 * Knocking SFX
 * Background art
 * Adjusting how the hints appear on screen
