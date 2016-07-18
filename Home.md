@@ -68,6 +68,10 @@ https://github.com/livperspective/treasureHunt
 Ryan McMahon
 https://github.com/mcmadness/JennaPartyTHF
 https://mcmadness.itch.io/jennas-party
+
+Omar Dirahoui
+https://omardir.itch.io/treasure-hunter?secret=gm7jXi7eJGSp92FWsE2prvMlGks
+https://github.com/Tonic720/treasure_hunt
 ***
 ***
 
