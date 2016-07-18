@@ -61,6 +61,9 @@ Olivia Hu
 https://agithahime.itch.io/vaporeon-in-central-park
 https://github.com/livperspective/treasureHunt
 
+Ryan McMahon
+https://github.com/mcmadness/JennaPartyTHF
+https://mcmadness.itch.io/jennas-party
 ***
 ***
 
