@@ -43,4 +43,41 @@ Rachel: By Monday I plan to update the art and add other small features like mus
 
 Varsha: I hope to have a polished game that is true to the theme. I plan to make the map larger, and add elements that make it seem like a "journey through life"
 
+***
 
+Mike and Ryan
+•	RESPONSE 1: In your opinion, what is each prototype's strengths and weaknesses?
+o	Strengths:
+♣	The design with four halls and 6 doors in each hall is really clever.  It lends the game to more exploration.
+♣	The hint text is pretty funny.
+♣	The help/how to play text at the beginning is implemented into the main gameplay.
+o	Weaknesses:
+♣	The game doesn’t currently work in Unity, but Ryan is going to re-upload it to GitHub.
+♣	The game doesn’t have a background.
+♣	Code for hints may need some work, but it’s still usable.
+♣	The player sometimes gets stuck on walls.
+♣	The player sometimes moves on top of hint characters and doors, but sometimes passes under them.
+♣	A sound effect for knocking would provide useful player feedback.
+
+•	RESPONSE 2: in both of your opinions, what does each game need? what could the new mechanic be?
+o	What does this need
+♣	The game needs some new art specifically on the background.
+♣	New music that fits better might be great too, perhaps it can be a sound zone at the party.
+♣	A second pass on layering.
+♣	A second pass on wall/player interactions
+♣	A sound effect for knocking
+♣	Start/How to play screen.
+o	New Mechanic
+♣	Phasing through walls for a limited amount of time fits well with one of the hint quotes.  (I’ll have to be careful not to make all the walls phasable so that the player doesn’t get stuck outside the confines of the game).
+
+•	RESPONSE 3: what do you aim to have done by Wednesday? why are you prioritizing those tasks?
+o	Second pass on Layering
+o	Background art
+o	Knocking SFX
+
+•	RESPONSE 4: what do you aim to have done for next Monday? will you have time to do all that?
+o	Start/How to Play Screen
+o	Second pass on wall/player interactions
+o	Adjusting how the hints appear on screen
+o	New Music
+o       Sound Zone (time permitting)
