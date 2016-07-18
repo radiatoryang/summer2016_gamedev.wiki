@@ -88,9 +88,10 @@ Nicholas Primiano
 <p>https://pendrill.itch.io/mamie?secret=q0eA4V7MWDdpc7OgVSQgz4Ww08<p>
 <p>https://github.com/Pendrill/Week2TreasureHunt<p>
 
-* Brett Moody (Looking for Republican Candidate)
+* Brett Moody (Satirical Political Adventure Game - Looking for Republican Candidate 2016)
 
 https://bam547.itch.io/republican-candidate-treasure-hunt
+https://github.com/bam4/treasurehuntRNC
 
 * Ryan Wang
 <p>https://foranswer.itch.io/treasurehuntinggamepractice
