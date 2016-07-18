@@ -38,7 +38,7 @@ Nicholas Primiano
 
 * Marcus Guimaraes
 <p>https://mguimaraes42.itch.io/tronsure-hunt?secret=xvxwlv4oqW0mnHDuGgzn6bNDsxk<p>
-<p>https://github.com/mzguimaraes/TreasureHunt/tree/master/Assets<p>
+<p>https://github.com/mzguimaraes/TreasureHunt<p>
 
 * Aleksei Waddington
 <p>https://pendrill.itch.io/mamie?secret=q0eA4V7MWDdpc7OgVSQgz4Ww08<p>
