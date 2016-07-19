@@ -219,3 +219,24 @@ Loren’s game: Implement new art assets into the game. Getting the win and fail
 Aleksei’s game: Having the  wrong phone calls play a more important role in the game, and add more agency to these interactions. I probably will get it all done, but if I can’t, I’d give up the randomization of door-to-room connections.
 
 
+
+Nick and Ryan W. 
+Response 1: 
+Nick: 
+Ryan's game is simple and bug free. The map is fairly easy to navigate (through the walls seem bouncy). Some of the hints are difficult to find and some assets could be improved (ex. background and arrows). The game world lacks dynamic elements (doors). Some text is too small to read. 
+Ryan: 
+Response 2: 
+Nick: 
+Ryan's game could use a better hint system, UI changes(text readability), and improved assets (sprites and music). Additionally, it would benefit from additional game mechanics (speed boost or locking doors). Ideally, on-click shooting system and damage zones will be added. 
+Ryan: 
+Response 3: 
+Nick: 
+Music and a start menu will be compete. Additionally, the UI will be improved and some assets will be replaced. An end scene will be added.
+Ryan: 
+Response 4: 
+Nick: 
+All asset changes will be made. Damage zones will be implemented.  Damage zones will be added as well. Shooting might be added. 
+Ryan:
+
+
+
