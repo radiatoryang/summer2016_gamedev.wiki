@@ -141,6 +141,45 @@ Things to do before next Monday:
 
 ***
 
+Brett Moody (In Reference to Marcus's Game)
+
+
+Response (Strengths and Weaknesses)
+
+Strengths:
+- Movement feels fluid and responsive.
+- Theme is well executed.
+- Visual style is sharp and futuristic. Like the minimalist aesthetic.
+- Door opening adds some complexity to the map.
+
+Weaknesses:
+- Map does not progress. There are large sections in which your movement is arbitrary.
+- Too easy.
+- Tron does not look in the direction he is going.
+- Empty spaces that serve no purpose.
+- Looks like a platformer at first.
+- Compass is too far from the main play zone.
+- Not enough hints.
+- Characters from other worlds do not mesh well with that of Tron.
+
+Response #2:
+This game needs more meaningful choice. The area at its bottom serves no purpose. It is just a bunch of empty corridors. It also needs a stronger story. Right now, the stakes of this situation are very low. Tron is just picking up his disc from a locker. It could use an action mechanic, like throwing a disc or jumping.
+
+Response #3 & #4: 
+
+- Before Wednesday, I need to:
+1. Figure out a new mechanic.
+2. Write a new story
+2. Design a new map and populate it.
+
+It is important to do these steps in this order because the earlier steps will inform the others. The new mechanic will shape how the level works.
+
+Before Monday, I need to:
+1. Write all the project's code.
+2. Debug.
+3. Do an art pass.
+
+
 Omar and Olivia
 
 Omar's game has a nice flipped treasure hunting player dynamic and a very defined dungeon map. It however has a generic default text and a buggy trail. Olivia's game has a nice environment and text design. However the text doesn't disappear when the player moves away from the hints, and it needs more of a mazelike structure in the map.
