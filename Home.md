@@ -124,7 +124,7 @@ https://github.com/ksai00/texteditor
 
 Loren Sosnick
 https://cuteandscary13.itch.io/they-tell-me-to-but-i-dont-want-to?secret=oeMlOdWDuJOp3TuuwnyVOtq7dEs
-
+https://github.com/CuteandScary13/TreasureHunt.git
 
 ***
 ***
