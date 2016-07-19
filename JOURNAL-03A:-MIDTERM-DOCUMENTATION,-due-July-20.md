@@ -138,3 +138,13 @@ Things to do before Wednesday:
 Things to do before next Monday:
 - Polish the game map(it is time-consuming)
 - Maybe add some enemies?
+
+***
+
+Omar and Olivia
+
+Omar's game has a nice flipped treasure hunting player dynamic and a very defined dungeon map. It however has a generic default text and a buggy trail. Olivia's game has a nice environment and text design. However the text doesn't disappear when the player moves away from the hints, and it needs more of a mazelike structure in the map.
+
+Omar's game could use a mechanic where the treasure chest loses coins, or health, as it moves, but gains speed. The treasure chest will need to gain back health to fight the knight it's looking for. Olivia's game could have a mechanic where being too close to a Pokemon trainer will cause them to throw a Pokeball at Eevee, diminishing her health to make her catchable, ending the game.
+
+Olivia: By Wednesday I aim to have the health loss and gain mechanic implemented. For next Monday  I want to also add the possibility of fighting the knight and swapping out graphics.
