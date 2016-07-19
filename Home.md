@@ -120,7 +120,7 @@ https://github.com/Tonic720/treasure_hunt
 
 Varsha Prem
 https://ksai.itch.io/lost?secret=jHBTtwZ6uYx3vwIRaZY6Q4Y2U
-https://github.com/ksai00/texteditor
+https://github.com/ksai00/Treasure-hunt-game
 
 Loren Sosnick
 https://cuteandscary13.itch.io/they-tell-me-to-but-i-dont-want-to?secret=oeMlOdWDuJOp3TuuwnyVOtq7dEs
