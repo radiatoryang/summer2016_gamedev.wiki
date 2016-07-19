@@ -201,15 +201,21 @@ Strengths: Artistically well done. The game is aesthetically pleasing in general
 Weaknesses: The player could sometimes get stuck on walls due to the position of the collisions, which could sometimes render the experience frustrating. Narratively unengaging. 
  
 RESPONSE 2: in both of your opinions, what does each game need? what could the new mechanic be?
+
 Loren’s: More information needs to be communicated to the player for them to have a clearer understanding of the game. Making taking the pills a part of the game throughout the play through, instead of just the end goal. This can be done by adding “stability” meter (like in Amnesia: Dark Descent) and battle mechanics.
+
 Aleksei’s: It needs to be more engaging to the player. This could be done by making it less linear in reaching the goal. There also could be consequences to picking the wrong and interacting with other objects. This could be done by making the doors/rooms connect non-logically or not always in the same order during a playthrough, therefore manipulating with the player’s expectation.
 
 RESPONSE 3: what do you aim to have done by Wednesday? why are you prioritizing those tasks?
+
 Loren’s game: A basic map of the game world and start working on the consequences of going through the different stanzas/mazes. These are the central parts to the game, and everything else builds off of it.
+
 Aleksei’s game: How to add rooms while playing the game. This is an important part that can be built off of.
 
 RESPONSE 4: what do you aim to have done for next Monday? will you have time to do all that?
+
 Loren’s game: Implement new art assets into the game. Getting the win and fail states figured out. Including some sort of health and stability meter. Adding more mazes. Add hallucinogenic enemies ( that you might need to fight). I hope I will have the time, but if not I will that the fighting, and just make it about avoiding the enemies.
+
 Aleksei’s game: Having the  wrong phone calls play a more important role in the game, and add more agency to these interactions. I probably will get it all done, but if I can’t, I’d give up the randomization of door-to-room connections.
 
 
