@@ -191,18 +191,23 @@ Olivia: By Wednesday I aim to have the health loss and gain mechanic implemented
 ***
 
 RESPONSE 1: in both of your opinions, what is each prototype's strengths and weaknesses?
+
 Loren’s game: 
 Strengths: The game is an enjoyable experience as it combines interesting themes which fit the gameplay. The mechanics also match the theme enabling the players to understand what is going on and the implications of their decisions. The art style and maze design are interesting. The overall narrative concepts tackled are original. It is clear work was put in having the collisions for the mazes work well. 
 Weaknesses: The initial orientation and the objective are unclear. There are no boundaries that stop the player from exiting the game. The text from the poem wasn’t brought into focus effectively. The player avatar was too small, as constrained by the art.
+
 Aleksei’s game:
 Strengths: Artistically well done. The game is aesthetically pleasing in general, from the sounds, to the art, to how the text was displayed. It felt very fluid playing through the different floors. Took advantage of the creative space provided by the prompt. The use of separate locations worked well with the overall idea. 
-Weaknesses: The player could sometimes get stuck on walls due to the position of the collisions, which could sometimes render the experience frustrating. Narratively unengaging.  
+Weaknesses: The player could sometimes get stuck on walls due to the position of the collisions, which could sometimes render the experience frustrating. Narratively unengaging. 
+ 
 RESPONSE 2: in both of your opinions, what does each game need? what could the new mechanic be?
 Loren’s: More information needs to be communicated to the player for them to have a clearer understanding of the game. Making taking the pills a part of the game throughout the play through, instead of just the end goal. This can be done by adding “stability” meter (like in Amnesia: Dark Descent) and battle mechanics.
 Aleksei’s: It needs to be more engaging to the player. This could be done by making it less linear in reaching the goal. There also could be consequences to picking the wrong and interacting with other objects. This could be done by making the doors/rooms connect non-logically or not always in the same order during a playthrough, therefore manipulating with the player’s expectation.
+
 RESPONSE 3: what do you aim to have done by Wednesday? why are you prioritizing those tasks?
 Loren’s game: A basic map of the game world and start working on the consequences of going through the different stanzas/mazes. These are the central parts to the game, and everything else builds off of it.
 Aleksei’s game: How to add rooms while playing the game. This is an important part that can be built off of.
+
 RESPONSE 4: what do you aim to have done for next Monday? will you have time to do all that?
 Loren’s game: Implement new art assets into the game. Getting the win and fail states figured out. Including some sort of health and stability meter. Adding more mazes. Add hallucinogenic enemies ( that you might need to fight). I hope I will have the time, but if not I will that the fighting, and just make it about avoiding the enemies.
 Aleksei’s game: Having the  wrong phone calls play a more important role in the game, and add more agency to these interactions. I probably will get it all done, but if I can’t, I’d give up the randomization of door-to-room connections.
