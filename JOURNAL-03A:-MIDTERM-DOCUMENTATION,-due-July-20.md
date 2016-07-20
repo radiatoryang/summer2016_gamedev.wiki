@@ -238,7 +238,7 @@ Ryan: <br>
 Title and ending page will be designed.
 Response 4: <br>
 Nick: <br>
-All asset changes will be made. Damage zones will be implemented.  Damage zones will be added as well. Shooting might be added. <br>
+All asset changes will be made. Damage zones will be implemented.  Damage zones will be added as well. Shooting might be added. More enemies and a death scene will be added. <br>
 Ryan:<br>
 All asset changes will be made. A new mechanism for the doors will be added so the door won't keep opening and closing.
 
