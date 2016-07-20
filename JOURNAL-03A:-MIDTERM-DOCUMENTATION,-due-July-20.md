@@ -52,6 +52,10 @@ Mike on Ryan's Strengths:
 * The design with four halls and 6 doors in each hall is really clever.  It lends the game to more exploration.
 * The hint text is pretty funny.
 * The help/how to play text at the beginning is implemented into the main gameplay.
+Ryan on Mike's Strengths:
+* Great art usage/design for character models
+* Background imagery/music sets up a nice ambience
+* Hints are well thought out, cryptic but fun to solve
 Mike on Ryan's Weaknesses:
 * The game doesn’t currently work in Unity, but Ryan is going to re-upload it to GitHub.
 * The game doesn’t have a background.
@@ -59,6 +63,13 @@ Mike on Ryan's Weaknesses:
 * The player sometimes gets stuck on walls.
 * The player sometimes moves on top of hint characters and doors, but sometimes passes under them.
 * A sound effect for knocking would provide useful player feedback.
+Ryan on Mike's Weaknesses:
+* Player controls need normalizing
+* Mostly linear level design
+* Could change background design outside of walls
+* Slight taking for initial hint location/hint sprite position (facing player vs facing a wall)
+* Could try to remove top-left instructions for a more immersive experience
+*Treasure can be received quite far away from treasure sprite
 
 2: In both of your opinions, what does each game need? what could the new mechanic be?
 Mike on What Ryan's Game Needs:
@@ -69,6 +80,11 @@ Mike on What Ryan's Game Needs:
 * A sound effect for knocking
 * Start/How to play screen.
 * New Mechanic - Phasing through walls for a limited amount of time fits well with one of the hint quotes.  (I’ll have to be careful not to make all the walls phasable so that the player doesn’t get stuck outside the confines of the game).
+Ryan on What Mike's Game Needs:
+* Fix up on level design (including hint/treasure location and interaction)
+* Player control and HUD rework
+* Small art changes to blend into "dungeon" environment (also more consistent art, either all pixel or all drawn art)
+* New Mechanic - Either doors and keys or "escape the dungeon" (with environmental hazards the player has to overcome) after the player has picked up the treasure, or both
 
 3: What do you aim to have done by Wednesday? why are you prioritizing those tasks?
 Mike on Ryan's Game:
@@ -76,13 +92,24 @@ Mike on Ryan's Game:
 * Second pass on Layering
 * Second pass on wall/player interactions
 I'm prioritizing these tasks to make the game a little less buggy and meet project requirements
+Ryan on Mike's Game:
+* Normalizing
+* Blueprint for larger/more complex level design (including potential door/key locations)
+* Treasure-get distance patch
+I'm basing my priorities for this work on relative quickness—it allows me to remake my game first before getting into Mike's in depth
 
 4: What do you aim to have done for next Monday? will you have time to do all that?
+Mike on Ryan's Game:
 * Knocking SFX
 * Background art
 * Adjusting how the hints appear on screen
 * New Music
 * Sound Zone at Party (time permitting)
+Ryan on Mike's Game:
+* Full dungeon design with doors (including "escape" feature)
+* Character HUD update
+* Additional "outside" the walls background
+* Art update
 
 ***
 Marcus Guimaraes:
@@ -241,6 +268,5 @@ Nick: <br>
 All asset changes will be made. Damage zones will be implemented.  Damage zones will be added as well. Shooting might be added. More enemies and a death scene will be added. <br>
 Ryan:<br>
 All asset changes will be made. A new mechanism for the doors will be added so the door won't keep opening and closing.
-
 
 
