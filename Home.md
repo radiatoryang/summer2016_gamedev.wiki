@@ -63,6 +63,8 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Brett Moody:
 * https://github.com/bam4/TreasureHunt
 
+*Marcus Guimaraes: https://github.com/mzguimaraes/Week02FindTreasure
+
 
 ***
 ***
