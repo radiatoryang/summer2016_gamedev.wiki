@@ -71,6 +71,7 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Omar Dirahoui https://github.com/Tonic720/midterm_treasure_hunt
 * Ryan McMahon https://github.com/mcmadness/Week02bAdventure.git
 * Varsha Prem https://github.com/ksai00/Real-Treasure-Hunt
+* Mike Thal - https://github.com/mikeathal/TreasureHuntRedo
 
 ***
 ***
