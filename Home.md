@@ -63,7 +63,7 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Brett Moody:
 * https://github.com/bam4/TreasureHunt
 
-*Marcus Guimaraes: https://github.com/mzguimaraes/Week02FindTreasure
+* Marcus Guimaraes: https://github.com/mzguimaraes/Week02FindTreasure
 
 * Aleksei Waddington: https://github.com/Pendrill/TreasureHunt
 * Olivia Hu https://github.com/livperspective/treasure_hunt
@@ -72,6 +72,7 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Ryan McMahon https://github.com/mcmadness/Week02bAdventure.git
 * Varsha Prem https://github.com/ksai00/Real-Treasure-Hunt
 * Mike Thal - https://github.com/mikeathal/TreasureHuntRedo
+* Loren Sosnick - https://github.com/CuteandScary13/Week2TreasureHunt
 
 ***
 ***
