@@ -65,6 +65,8 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 
 *Marcus Guimaraes: https://github.com/mzguimaraes/Week02FindTreasure
 
+* Aleksei Waddington: https://github.com/Pendrill/TreasureHunt
+
 
 ***
 ***
