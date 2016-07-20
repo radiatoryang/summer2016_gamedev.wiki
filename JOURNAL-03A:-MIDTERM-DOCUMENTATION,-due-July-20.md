@@ -101,7 +101,7 @@ I'm prioritizing these tasks to make the game a little less buggy and meet proje
 Ryan on Mike's Game:
 * Normalizing
 * Blueprint for larger/more complex level design (including potential door/key locations)
-* Treasure-get distance patch
+* Treasure-get distance patch 
 I'm basing my priorities for this work on relative quickness—it allows me to remake my game first before getting into Mike's in depth
 
 4: What do you aim to have done for next Monday? will you have time to do all that?
@@ -113,6 +113,7 @@ Mike on Ryan's Game:
 * Sound Zone at Party (time permitting)
 
 Ryan on Mike's Game:
+* Start screen
 * Full dungeon design with doors (including "escape" feature)
 * Character HUD update
 * Additional "outside" the walls background
