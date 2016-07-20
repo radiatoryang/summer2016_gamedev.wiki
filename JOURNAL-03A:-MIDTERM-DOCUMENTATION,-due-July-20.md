@@ -225,18 +225,22 @@ Response 1: <br>
 Nick: <br>
 Ryan's game is simple and bug free. The map is fairly easy to navigate (through the walls seem bouncy). Some of the hints are difficult to find and some assets could be improved (ex. background and arrows). The game world lacks dynamic elements (doors). Some text is too small to read. <br>
 Ryan: <br>
+Nick's game is relatively complex. The map is large enough for the player to spend one minute but the mapping is relatively simple. Characters' size could be improved, and the art style could be changed based on gaming dynamics.
 Response 2: <br>
 Nick: <br>
 Ryan's game could use a better hint system, UI changes(text readability), and improved assets (sprites and music). Additionally, it would benefit from additional game mechanics (speed boost or locking doors). Ideally, on-click shooting system and damage zones will be added. <br>
 Ryan: <br>
+Nick's game could be improved mostly by changing art materials, including new sprites and characters. Ideally, on-click shooting and damage system could be added. Title and ending page could be modified. New fonts will be introduced.
 Response 3: <br>
 Nick: <br>
 Music and a start menu will be compete. Additionally, the UI will be improved and some assets will be replaced. An end scene will be added.<br>
 Ryan: <br>
+Title and ending page will be designed.
 Response 4: <br>
 Nick: <br>
 All asset changes will be made. Damage zones will be implemented.  Damage zones will be added as well. Shooting might be added. <br>
 Ryan:<br>
+All asset changes will be made. A new mechanism for the doors will be added so the door won't keep opening and closing.
 
 
 
