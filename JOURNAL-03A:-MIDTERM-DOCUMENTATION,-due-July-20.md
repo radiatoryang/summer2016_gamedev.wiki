@@ -75,6 +75,7 @@ Ryan on Mike's Weaknesses:
 *Treasure can be received quite far away from treasure sprite
 
 2: In both of your opinions, what does each game need? what could the new mechanic be?
+
 Mike on What Ryan's Game Needs:
 * The game needs some new art, specifically for the background.
 * New music that fits better might be great too. Perhaps there can be a sound zone at the party.
