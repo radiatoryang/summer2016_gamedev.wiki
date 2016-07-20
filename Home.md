@@ -68,6 +68,7 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Aleksei Waddington: https://github.com/Pendrill/TreasureHunt
 * Olivia Hu https://github.com/livperspective/treasure_hunt
 * Rachel Clayton https://github.com/RachelClayton/Treasure-hunt-game.git
+* Omar Dirahoui https://github.com/Tonic720/midterm_treasure_hunt
 
 ***
 ***
