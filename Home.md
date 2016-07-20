@@ -20,6 +20,23 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 3B, due July 25
+
+## FINISH YOUR MIDTERM PROJECT
+- make sure you address all the requirements below
+- include a link to your WebGL player below (and if you haven't already, INCLUDE A LINK TO YOUR MIDTERM GITHUB REPO)
+
+***
+put midterm project links below
+***
+
+
+
+
+
+***
+***
+
 # WEEK 3A, due July 20
 <pre>partners:
 Mike, Ryan McMahon
