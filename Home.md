@@ -1,7 +1,7 @@
-### JOIN THE CLASS SLACK: https://summer2016gamedev.slack.com
-- sign-up with your nyu.edu e-mail to get instant access
-- use your first name / nickname as your username
-- in this class, we will use Slack instead of e-mail
+### RESOURCES:
+- http://radiatoryang.github.io/unity-cheat-sheet/
+- http://www.bfxr.net/
+- http://www.freesound.org/
 
 ### TO TURN IN JOURNALS:
 - click a Journal page (see sidebar to the right) and then click "Edit" button near the top
