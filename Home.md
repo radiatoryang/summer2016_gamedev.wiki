@@ -70,6 +70,7 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Rachel Clayton https://github.com/RachelClayton/Treasure-hunt-game.git
 * Omar Dirahoui https://github.com/Tonic720/midterm_treasure_hunt
 * Ryan McMahon https://github.com/mcmadness/Week02bAdventure.git
+* Yang Liu: https://github.com/GhostatSpirit/TreasureHunt.git
 
 ***
 ***
