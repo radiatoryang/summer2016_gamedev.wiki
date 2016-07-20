@@ -59,7 +59,7 @@ John, Akash</pre>
 link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesday, but be ready to show your progress)
 ***
 
-
+*Nicholas Primiano: https://github.com/nicholasprimiano/TreasureHuntingGame
 * Brett Moody:
 * https://github.com/bam4/TreasureHunt
 
