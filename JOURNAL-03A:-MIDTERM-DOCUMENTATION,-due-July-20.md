@@ -210,9 +210,16 @@ Response #3 & #4:
 It is important to do these steps in this order because the earlier steps will inform the others. The new mechanic will shape how the level works.
 
 Before Monday, I need to:
-1. Write all the project's code.
-2. Debug.
-3. Do an art pass.
+1. Write scripts for characters.
+2. Add treasure objects.
+3. Add module that lets you pick your goal.
+4. Add workbench.
+5. Add win state.
+6. Add floor panels.
+7. Add title screen.
+8. Add opening monologue.
+9. Add extra functionality from items.
+10. Debug
 
 
 Omar and Olivia
