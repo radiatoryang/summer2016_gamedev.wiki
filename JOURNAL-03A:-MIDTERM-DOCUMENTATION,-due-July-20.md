@@ -52,10 +52,12 @@ Mike on Ryan's Strengths:
 * The design with four halls and 6 doors in each hall is really clever.  It lends the game to more exploration.
 * The hint text is pretty funny.
 * The help/how to play text at the beginning is implemented into the main gameplay.
+
 Ryan on Mike's Strengths:
 * Great art usage/design for character models
 * Background imagery/music sets up a nice ambience
 * Hints are well thought out, cryptic but fun to solve
+
 Mike on Ryan's Weaknesses:
 * The game doesn’t currently work in Unity, but Ryan is going to re-upload it to GitHub.
 * The game doesn’t have a background.
@@ -63,6 +65,7 @@ Mike on Ryan's Weaknesses:
 * The player sometimes gets stuck on walls.
 * The player sometimes moves on top of hint characters and doors, but sometimes passes under them.
 * A sound effect for knocking would provide useful player feedback.
+
 Ryan on Mike's Weaknesses:
 * Player controls need normalizing
 * Mostly linear level design
@@ -80,6 +83,7 @@ Mike on What Ryan's Game Needs:
 * A sound effect for knocking
 * Start/How to play screen.
 * New Mechanic - Phasing through walls for a limited amount of time fits well with one of the hint quotes.  (I’ll have to be careful not to make all the walls phasable so that the player doesn’t get stuck outside the confines of the game).
+
 Ryan on What Mike's Game Needs:
 * Fix up on level design (including hint/treasure location and interaction)
 * Player control and HUD rework
@@ -92,6 +96,7 @@ Mike on Ryan's Game:
 * Second pass on Layering
 * Second pass on wall/player interactions
 I'm prioritizing these tasks to make the game a little less buggy and meet project requirements
+
 Ryan on Mike's Game:
 * Normalizing
 * Blueprint for larger/more complex level design (including potential door/key locations)
@@ -105,6 +110,7 @@ Mike on Ryan's Game:
 * Adjusting how the hints appear on screen
 * New Music
 * Sound Zone at Party (time permitting)
+
 Ryan on Mike's Game:
 * Full dungeon design with doors (including "escape" feature)
 * Character HUD update
