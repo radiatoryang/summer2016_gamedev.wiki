@@ -92,6 +92,7 @@ link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesd
 * Varsha Prem https://github.com/ksai00/Real-Treasure-Hunt
 * Mike Thal - https://github.com/mikeathal/TreasureHuntRedo
 * Loren Sosnick - https://github.com/CuteandScary13/Week2TreasureHunt
+* Yang Liu - https://github.com/GhostatSpirit/TreasureHunt
 
 ***
 ***
