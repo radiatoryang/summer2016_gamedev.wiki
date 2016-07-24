@@ -76,7 +76,7 @@ John, Akash</pre>
 link to your FORKED GITHUB REPO below (no WebGL deliverable required for Wednesday, but be ready to show your progress)
 ***
 
-*Nicholas Primiano: https://github.com/nicholasprimiano/TreasureHuntingGame
+* Nicholas Primiano: https://github.com/nicholasprimiano/TreasureHuntingGame
 * nprimiano.itch.io/midterm-treasure
 
 * Brett Moody:
