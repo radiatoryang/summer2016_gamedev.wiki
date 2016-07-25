@@ -15,6 +15,10 @@ In this lab, make a simple zombie survival game...
 - make sure the moveSpeed is a public variable, so you can tune it in Unity
 - when you're done, test it in play mode
 
+#### if you still need help with getting something to look at the mouse cursor, look here https://github.com/radiatoryang/summer2016_gamedev/blob/master/week4a/Assets/scripts/LookAtCursor2D.cs
+
+***
+
 ### 2. Code, implement, and test: a green circle "zombie" that moves toward the player
 - we already coded how similar "make ThingA move toward ThingB" in class today
 - tag your zombie gameobject with a "Zombie" tag
