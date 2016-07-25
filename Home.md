@@ -37,7 +37,9 @@ https://github.com/Seldkam/MidTermRepo
 https://seldkam.itch.io/political-treasure
 ----
 
-
+Marcus Guimaraes:
+* https://mguimaraes42.itch.io/sushi-on-the-run?secret=oWthwpYiomD6Moz9aCBUlmYE
+* https://github.com/mzguimaraes/Week02FindTreasure
 
 ***
 ***
