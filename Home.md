@@ -20,6 +20,24 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 4A homework, due July 27
+
+## DEVELOP: a simple zombie survival game https://github.com/radiatoryang/summer2016_gamedev/wiki/LAB-04A:-simple-zombie-survival-game,-due-July-27
+
+## JOURNAL 4A: what do prototypes prototype? https://github.com/radiatoryang/summer2016_gamedev/wiki/JOURNAL-04A:-What-do-prototypes-prototype%3F
+
+***
+add links to zombie survival WebGL players / github repos below here
+***
+
+
+
+
+
+
+***
+***
+
 # WEEK 3B, due July 25
 
 ## FINISH YOUR MIDTERM PROJECT
