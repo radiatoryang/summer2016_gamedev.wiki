@@ -59,6 +59,11 @@ Olivia:
 * https://agithahime.itch.io/treasure-hunter
 * https://github.com/livperspective/treasure_hunt
 
+__
+Mike:
+* https://mikeathal.itch.io/jennas-party-come-get-it
+* https://github.com/mikeathal/TreasureHuntRedo
+
 ***
 ***
 
