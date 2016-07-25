@@ -59,6 +59,10 @@ https://github.com/Seldkam/MidTermRepo
 https://seldkam.itch.io/political-treasure
 ----
 
+Brett Moody:
+* https://github.com/bam4/TreasureHunt
+*  https://bam547.itch.io/midterm (Had to create Downloadable File because WebGL build not working)
+
 Marcus Guimaraes:
 * https://mguimaraes42.itch.io/sushi-on-the-run?secret=oWthwpYiomD6Moz9aCBUlmYE
 * https://github.com/mzguimaraes/Week02FindTreasure
