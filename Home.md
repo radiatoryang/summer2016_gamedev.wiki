@@ -46,6 +46,14 @@ Marcus Guimaraes:
 Ryan McMahon:
 * https://github.com/mcmadness/Week02bAdventure
 * https://mcmadness.itch.io/the-depths
+
+__
+
+Aleksei Waddington:
+*https://pendrill.itch.io/they-tell-me-to-take-my-meds?secret=kGtHC20GAZcuTyjQNFoCaaqE6g
+*https://github.com/Pendrill/TreasureHunt
+
+
 ***
 ***
 
