@@ -65,6 +65,12 @@ Mike:
 * https://mikeathal.itch.io/jennas-party-come-get-it
 * https://github.com/mikeathal/TreasureHuntRedo
 
+__
+
+Rachel:
+* https://rachelclayton.itch.io/galaxy-guides
+*https://github.com/RachelClayton/Treasure-hunt-game
+
 ***
 ***
 
