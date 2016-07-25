@@ -1,5 +1,10 @@
+In this lab, make a simple zombie survival game...
+- use WASD to move and Mouse to look and aim
+- click to shoot bullets and kill zombies
+- zombies move toward the player slowly, touching a zombie kills you
+- don't do graphics, just prototype everything with colored circles
 
-
+***
 ### 1. Code, implement, and test: a simple Player Controller: use WASD to move around, and use Mouse to look around (it looks at your cursor)
 - the player should be a gray square sprite, with a small black sprite parented to the "front" side of square (the top side of the square) so we know which way it's facing
 - we've coded movement before... see PlayerController.cs https://github.com/radiatoryang/summer2016_gamedev/tree/master/week03/Assets/scripts (and remember, you will need to change the "Gravity" and "Sensitivity" values in the Input Manager https://docs.unity3d.com/Manual/class-InputManager.html as well as configure the rigidbody with Collision Detection: Continuous, and Constraints: Freeze Rotation Z)
