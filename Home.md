@@ -95,6 +95,12 @@ __
 Yang:
 * https://lykavin.itch.io/tron
 * https://github.com/GhostatSpirit/TreasureHunt
+__
+
+Loren:
+*https://cuteandscary13.itch.io/midterm?secret=Lk2Eqh7mCVSiWd6pLvobBHWGqc
+*https://github.com/CuteandScary13/Week2TreasureHunt
+
 
 ***
 ***
