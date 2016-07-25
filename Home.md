@@ -41,6 +41,11 @@ Marcus Guimaraes:
 * https://mguimaraes42.itch.io/sushi-on-the-run?secret=oWthwpYiomD6Moz9aCBUlmYE
 * https://github.com/mzguimaraes/Week02FindTreasure
 
+——
+
+Ryan McMahon:
+* https://github.com/mcmadness/Week02bAdventure
+* https://mcmadness.itch.io/the-depths
 ***
 ***
 
