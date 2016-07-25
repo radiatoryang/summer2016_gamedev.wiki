@@ -36,7 +36,7 @@
 - what happens if the bullet never touches a zombie? what should the bullet do?
 - when you're done, test it in play mode
 
-### when you're done, turn in this homework on the main github wiki page!
+# when you're done, turn in this homework on the main github wiki page!
 
 ***
 
