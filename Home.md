@@ -50,7 +50,8 @@ Ryan McMahon:
 __
 
 Aleksei Waddington:
-* https://pendrill.itch.io/they-tell-me-to-take-my-meds?secret=kGtHC20GAZcuTyjQNFoCaaqE6g
+* https://pendrill.itch.io/they-tell-me-to-take-my-meds-2?secret=vpCwzHVUjJzk1XsJiaCEFesN8Tk (newest Build, use this link to play the game)
+* https://pendrill.itch.io/they-tell-me-to-take-my-meds?secret=kGtHC20GAZcuTyjQNFoCaaqE6g (old Build, has a typo in it, please ignore, will delete when I get home)
 * https://github.com/Pendrill/TreasureHunt
 
 __
