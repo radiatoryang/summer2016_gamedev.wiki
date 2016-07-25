@@ -53,6 +53,11 @@ Aleksei Waddington:
 * https://pendrill.itch.io/they-tell-me-to-take-my-meds?secret=kGtHC20GAZcuTyjQNFoCaaqE6g
 * https://github.com/Pendrill/TreasureHunt
 
+__
+
+Olivia:
+* https://agithahime.itch.io/treasure-hunter
+* https://github.com/livperspective/treasure_hunt
 
 ***
 ***
