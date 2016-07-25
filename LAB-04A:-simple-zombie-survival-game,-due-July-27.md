@@ -3,6 +3,7 @@
 ### 1. Code, implement, and test: a simple Player Controller: use WASD to move around, and use Mouse to look around (it looks at your cursor)
 - the player should be a gray square sprite, with a small black sprite parented to the "front" side of square (the top side of the square) so we know which way it's facing
 - we've coded movement before... see PlayerController.cs https://github.com/radiatoryang/summer2016_gamedev/tree/master/week03/Assets/scripts (and remember, you will need to change the "Gravity" and "Sensitivity" values in the Input Manager https://docs.unity3d.com/Manual/class-InputManager.html as well as configure the rigidbody with Collision Detection: Continuous, and Constraints: Freeze Rotation Z)
+- STOP AND TEST YOUR PLAYER MOVEMENT
 - to make the player look at the cursor, set the player's up direction... e.g:
 <code><pre>player.transform.up = cursorPositionInWorld - player.transform.up</pre></code>
 - tag your player gameobject with a "Player" tag (for more on tags, see https://docs.unity3d.com/Manual/Tags.html // https://unity3d.com/learn/tutorials/topics/interface-essentials/tags )
