@@ -2,7 +2,7 @@ In this lab, make a simple zombie survival game...
 - use WASD to move and Mouse to look and aim
 - click to shoot bullets and kill zombies
 - zombies move toward the player slowly, touching a zombie kills you
-- don't do graphics, just prototype everything with colored circles
+- don't do graphics, just prototype everything with colored circles and squares
 
 ***
 ### 1. Code, implement, and test: a simple Player Controller: use WASD to move around, and use Mouse to look around (it looks at your cursor)
