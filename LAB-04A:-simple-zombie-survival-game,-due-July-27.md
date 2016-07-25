@@ -10,7 +10,7 @@ In this lab, make a simple zombie survival game...
 - we've coded movement before... see PlayerController.cs https://github.com/radiatoryang/summer2016_gamedev/tree/master/week03/Assets/scripts (and remember, you will need to change the "Gravity" and "Sensitivity" values in the Input Manager https://docs.unity3d.com/Manual/class-InputManager.html as well as configure the rigidbody with Collision Detection: Continuous, and Constraints: Freeze Rotation Z)
 - STOP AND TEST YOUR PLAYER MOVEMENT
 - to make the player look at the cursor, set the player's up direction... e.g:
-<code><pre>player.transform.up = cursorPositionInWorld - player.transform.up</pre></code>
+<code><pre>player.transform.up = cursorPositionInWorld - player.transform.position;</pre></code>
 - tag your player gameobject with a "Player" tag (for more on tags, see https://docs.unity3d.com/Manual/Tags.html // https://unity3d.com/learn/tutorials/topics/interface-essentials/tags )
 - make sure the moveSpeed is a public variable, so you can tune it in Unity
 - when you're done, test it in play mode
