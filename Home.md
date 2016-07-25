@@ -31,6 +31,11 @@ put midterm project links below
 ***
 
 
+----
+Ilan T:
+https://github.com/Seldkam/MidTermRepo
+https://seldkam.itch.io/political-treasure
+----
 
 
 
