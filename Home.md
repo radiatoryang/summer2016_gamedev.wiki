@@ -104,6 +104,10 @@ Yang:
 * https://lykavin.itch.io/tron
 * https://github.com/GhostatSpirit/TreasureHunt
 
+Omar Dirahoui
+*https://omardir.itch.io/midterm-treasure-hunt?secret=ifZksUNAJy26uMWAIJ4XNL5Yg4
+*https://github.com/Tonic720/midterm_treasure_hunt
+
 ***
 ***
 
