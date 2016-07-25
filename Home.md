@@ -48,7 +48,11 @@ add links to zombie survival WebGL players / github repos below here
 put midterm project links below
 ***
 
-
+----
+Nicholas Primiano: 
+https://github.com/nicholasprimiano/TreasureHuntingGame
+nprimiano.itch.io/midterm-treasure
+----
 ----
 Ilan T:
 https://github.com/Seldkam/MidTermRepo
@@ -95,12 +99,6 @@ __
 Yang:
 * https://lykavin.itch.io/tron
 * https://github.com/GhostatSpirit/TreasureHunt
-__
-
-Loren:
-*https://cuteandscary13.itch.io/midterm?secret=Lk2Eqh7mCVSiWd6pLvobBHWGqc
-*https://github.com/CuteandScary13/Week2TreasureHunt
-
 
 ***
 ***
