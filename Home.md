@@ -32,8 +32,10 @@ add links to zombie survival WebGL players / github repos below here
 
 ----
 Nicholas Primiano:
+<p>
 https://nprimiano.itch.io/homework-04-zombie-survival-shooter
 https://github.com/nicholasprimiano/Zombie_Survival_Shooter
+</p>
 ----
 
 
