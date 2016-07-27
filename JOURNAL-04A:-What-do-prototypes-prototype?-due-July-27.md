@@ -86,3 +86,11 @@ what type of prototype is example 7, and why?
 It is primarily a role prototype, because it was used to gather data about how the consumer would use it in their life. It is also a look-and-feel prototype, because it is a physical model of what such a phone would "look and feel" like. 
 what type of prototype is example 10, and why?
 Look and feel to the max. Using pizza boxes to figure out how large and heavy a laptop should be is genius. 
+
+***
+* what's the difference between example 2 and example 3?
+The prototypes in example 2 and example 3 have different goals, or to say, different challenges to address. Example 2 focus mainly on the look and feel aspect of the handle box user interface, while example 3 focus mainly on the technical capabilities and implementation possibilities of the 3D space-planning application. Each of the two examples are specified to explore a certain crucial aspect of the artifact: example 2 ignores the implementation details by using a high-end tool called Macromedia Director, and example 3 neglected the aesthetics of the interface details in its prototype.
+• what type of prototype is example 7, and why?
+Despite its high-quality appearance, example 7 is more of a role example. The reason is that the main goal of this prototype is to help study objects imagine such a product in their daily settings in order to figure out the functionalities the study objects may expect. The high-quality appearance serves only as a supplement to realistically visualize the role of the artifact, and to help study objects imagine.
+• what type of prototype is example 10, and why?
+Example 10 is obviously a look-and-feel prototype since students are studying how the form factor of an architect’s computer should be. Example 10 also has some characteristics of a role prototype because an architect’s interactions with the computers can be observed.
