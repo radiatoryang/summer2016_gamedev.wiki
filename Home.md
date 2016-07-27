@@ -45,8 +45,7 @@ https://github.com/nicholasprimiano/Zombie_Survival_Shooter
 
 ***
 -Loren:
-https://cuteandscary13.itch.io/midterm
-https://github.com/CuteandScary13/Week2TreasureHunt
+https://github.com/CuteandScary13/ZombieGameAttempt2.git
 
 ***
 -Mike:
@@ -144,6 +143,10 @@ Yang:
 Omar Dirahoui
 *https://omardir.itch.io/midterm-treasure-hunt?secret=ifZksUNAJy26uMWAIJ4XNL5Yg4
 *https://github.com/Tonic720/midterm_treasure_hunt
+
+Loren:
+https://cuteandscary13.itch.io/midterm?secret=Lk2Eqh7mCVSiWd6pLvobBHWGqc
+https://github.com/CuteandScary13/Week2TreasureHunt
 
 ***
 ***
