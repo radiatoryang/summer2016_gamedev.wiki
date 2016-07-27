@@ -58,6 +58,11 @@ each person should individually prototype one aspect of the game, and then we'll
 - implementation: prototype NPCs? prototype core mechanic? prototype systems
 - role: sketch game levels? design game puzzles? prototype possible game world? prototype content
 
+## make sure you are working on the same Github repo / project!
+
+## don't push to github yet, we will talk about how to synchronize files / work on monday!!! (hint: IT'S GOING TO BE A MESS but it's OK, that's how we're going to learn it)
+
+## be ready to show progress to your group on Monday, August 1
 
 ***
 ***
