@@ -63,6 +63,11 @@ Rachel:
 * https://rachelclayton.itch.io/zombie-shooter
 * https://github.com/RachelClayton/ZombieShooter
 
+***
+Marcus:
+* https://mguimaraes42.itch.io/a-game-with-zombies-in-it?secret=XJInEB6HkWc6qXU7PzCm2uUvnQ
+* https://github.com/mzguimaraes/simpleZombieGame
+
 
 # WEEK 3B, due July 25
 
