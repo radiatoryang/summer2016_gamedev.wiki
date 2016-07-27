@@ -68,6 +68,12 @@ Marcus:
 * https://mguimaraes42.itch.io/a-game-with-zombies-in-it?secret=XJInEB6HkWc6qXU7PzCm2uUvnQ
 * https://github.com/mzguimaraes/simpleZombieGame
 
+***
+Ryan:
+*https://github.com/mcmadness/ZombieShooter.git
+*https://mcmadness.itch.io/zombie-shooter
+
+
 
 # WEEK 3B, due July 25
 
