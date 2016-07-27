@@ -20,6 +20,28 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# FINAL PROJECT: 
+make a simple local 2 player 2D game... due in 2.5 weeks (August 15) (the week after the last week of class)
+
+### final project groups
+- Rachel, Ryan M, Nick, Loren, Olivia
+- Omar, Ilan, Ryan W, Varsha, Aleksei
+- Marcus, Brett, Mike, Yang, John (if he ever comes back)
+
+# WEEK 4B: BEGIN WORKING ON FINAL PROJECT
+
+## group management tasks, DO THIS FIRST
+- make a public Slack channel for your group, have everyone join it
+- designate a "build master" to setup the project folder: create a new Unity project, put it on GitHub, add everyone as collaborators in the GitHub's settings
+- have everyone clone this repo and work from it, *do not* make a Unity project individually
+
+## discuss initial design direction as a group
+- competitive or co-op game? be able to cite 3 precedents / prior art / similar games
+- what is the core mechanic / activity? why? will that be easy or hard to develop?
+- what will be the controls / camera? why?
+
+***
+
 # WEEK 4A homework, due July 27
 
 ## DEVELOP: a simple zombie survival game https://github.com/radiatoryang/summer2016_gamedev/wiki/LAB-04A:-simple-zombie-survival-game,-due-July-27
