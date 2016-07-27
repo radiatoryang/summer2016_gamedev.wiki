@@ -90,6 +90,10 @@ Look and feel to the max. Using pizza boxes to figure out how large and heavy a 
 ***
 ### Yang Liu
 
+* what are the four (4) categories of prototypes?
+
+They are look and feel, implementation, role and finally, integration.
+
 * what's the difference between example 2 and example 3?
 
 The prototypes in example 2 and example 3 have different goals, or to say, different challenges to address. Example 2 focus mainly on the look and feel aspect of the handle box user interface, while example 3 focus mainly on the technical capabilities and implementation possibilities of the 3D space-planning application. Each of the two examples are specified to explore a certain crucial aspect of the artifact: example 2 ignores the implementation details by using a high-end tool called Macromedia Director, and example 3 neglected the aesthetics of the interface details in its prototype.
