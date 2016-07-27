@@ -75,3 +75,14 @@ Example 7 is a look and feel prototype because it demonstrates the visual and ph
 
 * What type is example 10 and why?
 Example 10 is a look and feel prototype because it uses a pizza box to demonstrate the weight, size, and shape of the computer being designed.  However, the pizza box can’t show the uses of a computer (like a role prototype) or how the device functions (like an implementation prototype).  Though this prototype doesn’t show what the laptop is capable of, it could be argued that portability and light weight are roles of the computer in someone’s everyday life.
+
+
+Varsha Prem
+what are the four (4) categories of prototypes?
+The four categories are role, look and feel, implementation, and integration.
+what's the difference between example 2 and example 3?
+The two prototypes were developed simultaneously, and were intended to prototype different aspects of the game. Example 2 is the "look-and-feel" prototype that tests how a user interacts with the environment, while example 3 is an implementation prototype, the technical base of the game that the programmers will then elaborate upon.
+what type of prototype is example 7, and why?
+It is primarily a role prototype, because it was used to gather data about how the consumer would use it in their life. It is also a look-and-feel prototype, because it is a physical model of what such a phone would "look and feel" like. 
+what type of prototype is example 10, and why?
+Look and feel to the max. Using pizza boxes to figure out how large and heavy a laptop should be is genius. 
