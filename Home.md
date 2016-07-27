@@ -38,10 +38,13 @@ https://github.com/nicholasprimiano/Zombie_Survival_Shooter
 </p>
 ----
 
-
+***
+-Loren:
+https://cuteandscary13.itch.io/midterm
+https://github.com/CuteandScary13/Week2TreasureHunt
 
 ***
-***
+
 
 # WEEK 3B, due July 25
 
