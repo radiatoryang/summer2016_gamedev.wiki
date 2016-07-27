@@ -30,6 +30,11 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 add links to zombie survival WebGL players / github repos below here
 ***
 
+Brett Moody:
+
+https://bam547.itch.io/brett-zombie-game
+https://github.com/bam4/ZombieSurvivalGameBrettM
+
 ----
 Nicholas Primiano:
 <p>
