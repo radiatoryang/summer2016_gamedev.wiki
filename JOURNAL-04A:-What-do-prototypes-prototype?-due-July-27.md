@@ -46,5 +46,11 @@ Aleksei Waddington:
 2.	The difference between example two and three is that, though both prototypes involve manipulating objects and space, their goals are vastly different. Example two wants to determine how it feels for the user to manipulate the object using the tools given. While example three is looking to test the capabilities of the hardware being used. The objects were manipulated to determine how complex of a scene the computer could handle.
 3.	Example 7 would fall under the Role category of prototypes. The reason for this is because the prototype offered a visual representation of a possible product that could potentially be bought. This prototype could lead its subjects to wonder about its functionality, possible price, chances of a sale. The prototype was used to determine whether the product was effective at conveying its role, not as a test of its functionality or feasibility.
 4.	Example 10 falls under the Look and Feel Category. Here the prototype was used to determine how convenient it was to carry around. Designers used a pizza box to recreate a possible design for a laptop. After having a subject carry the pizza box around, the designers quickly found the design to be frustrating and inconvenient; it conflicted with other items in terms of space, and was too heavy. This opted them to consider a smoother design. The purpose and actual creation were less of a concern. They really focused on how it felt to include such an object in a daily scenario.
+* Omar Dirahoui
+1.	The four categories of prototypes are Role how it will serves in the users life, Look and Feel what the use will see hear and feel while using it, Implementation refers to what will make it function and finally Integration which combines the other three types.
+2.	The difference between example 2 and 3 is example was look and feel showing how it feel to use the program with the controlling of the rotation and position of the object while example 3 was implementation showing what you could do when you use the program.
+3.	Example 7 was mainly the role category focusing how it will be used in the users life with a little of look and feel by using a telephone look.
+4.	Example 10 the pizza box computer prototype was focused on the look and feel showing how heavy the computer would be and how it be more portable then other computers
+
 
 ***
