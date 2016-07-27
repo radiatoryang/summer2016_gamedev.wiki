@@ -58,6 +58,11 @@ https://github.com/CuteandScary13/Week2TreasureHunt
 * https://pendrill.itch.io/zombieshooter?secret=6dvqDYEKvHSf2nYWmrebngSVgjA
 * https://github.com/Pendrill/ZombieGame
 
+***
+Rachel:
+* https://rachelclayton.itch.io/zombie-shooter
+* https://github.com/RachelClayton/ZombieShooter
+
 
 # WEEK 3B, due July 25
 
