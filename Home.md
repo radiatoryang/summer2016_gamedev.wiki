@@ -82,6 +82,10 @@ Varsha
 https://github.com/ksai00/ZombieGame
 (broken) https://ksai.itch.io/zombiegame
 
+Omar Dirahoui
+* https://github.com/Tonic720/Zombie_Shooter
+* https://omardir.itch.io/zombie-shooter?secret=i39Q9I0xdjxMbkWmI6e5lVqlLQ
+
 # WEEK 3B, due July 25
 
 ## FINISH YOUR MIDTERM PROJECT
