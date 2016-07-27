@@ -97,6 +97,7 @@ The prototypes in example 2 and example 3 have different goals, or to say, diffe
 • what type of prototype is example 7, and why?
 
 Despite its high-quality appearance, example 7 is more of a role example. The reason is that the main goal of this prototype is to help study objects imagine such a product in their daily settings in order to figure out the functionalities the study objects may expect. The high-quality appearance serves only as a supplement to realistically visualize the role of the artifact, and to help study objects imagine.
+
 • what type of prototype is example 10, and why?
 
 Example 10 is obviously a look-and-feel prototype since students are studying how the form factor of an architect’s computer should be. Example 10 also has some characteristics of a role prototype because an architect’s interactions with the computers can be observed.
