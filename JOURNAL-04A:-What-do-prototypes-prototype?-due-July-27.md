@@ -57,10 +57,10 @@ Aleksei Waddington:
 
 Mike Thal
 * What are the four (4) categories of prototypes?
-1.	Role
-2.	Look and Feel
-3.	Implementation
-4.	Integration
+ 1. Role
+ 2. Look and Feel
+ 3. Implementation
+ 4. Integration
 
 * What's the difference between example 2 and example 3?
 Example 2 is a look and feel prototype because it demonstrates the visual textures of digital furniture created by this software. Example 3 is an implementation prototype because it demonstrates how this digital furniture could fit into a digital space.
