@@ -127,7 +127,7 @@ Ryan:
 
 Varsha
 https://github.com/ksai00/ZombieGame
-(broken) https://ksai.itch.io/zombiegame
+https://ksai.itch.io/zombiegame
 
 Omar Dirahoui
 * https://github.com/Tonic720/Zombie_Shooter
