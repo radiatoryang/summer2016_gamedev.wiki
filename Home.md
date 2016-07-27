@@ -78,6 +78,10 @@ Ryan:
 * https://lykavin.itch.io/zombie-game
 * https://github.com/GhostatSpirit/Week04ZombieLab
 
+Varsha
+https://github.com/ksai00/ZombieGame
+(broken) https://ksai.itch.io/zombiegame
+
 # WEEK 3B, due July 25
 
 ## FINISH YOUR MIDTERM PROJECT
@@ -151,6 +155,9 @@ Omar Dirahoui
 Loren:
 https://cuteandscary13.itch.io/midterm?secret=Lk2Eqh7mCVSiWd6pLvobBHWGqc
 https://github.com/CuteandScary13/Week2TreasureHunt
+
+Varsha
+https://github.com/ksai00/Real-Treasure-Hunt
 
 ***
 ***
