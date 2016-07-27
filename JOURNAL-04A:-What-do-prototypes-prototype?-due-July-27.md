@@ -37,3 +37,14 @@ What kind of prototype is example 7?
 
 What kind of prototype is example 10?
 * It is a look and feel prototype.  It was used primarily to test weight and form, and how those impact the artifact’s usability.
+
+***
+
+Aleksei Waddington:
+
+1.	The four categories of prototypes are Role, Look and Feel, Implementation, and finally Integration.
+2.	The difference between example two and three is that, though both prototypes involve manipulating objects and space, their goals are vastly different. Example two wants to determine how it feels for the user to manipulate the object using the tools given. While example three is looking to test the capabilities of the hardware being used. The objects were manipulated to determine how complex of a scene the computer could handle.
+3.	Example 7 would fall under the Role category of prototypes. The reason for this is because the prototype offered a visual representation of a possible product that could potentially be bought. This prototype could lead its subjects to wonder about its functionality, possible price, chances of a sale. The prototype was used to determine whether the product was effective at conveying its role, not as a test of its functionality or feasibility.
+4.	Example 10 falls under the Look and Feel Category. Here the prototype was used to determine how convenient it was to carry around. Designers used a pizza box to recreate a possible design for a laptop. After having a subject carry the pizza box around, the designers quickly found the design to be frustrating and inconvenient; it conflicted with other items in terms of space, and was too heavy. This opted them to consider a smoother design. The purpose and actual creation were less of a concern. They really focused on how it felt to include such an object in a daily scenario.
+
+***
