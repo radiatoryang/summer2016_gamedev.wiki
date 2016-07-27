@@ -11,6 +11,10 @@ add journal entries below here
 ***
 
 
+Brett:
+
+The four main categories of prototyping are look and feel (aesthetics), role (function), (technical) implementation and integration. Example two prototyped the 3D space-planning software’s aesthetics, while example three tested the underlying technology of the 3D space-planning software. Either prototype could have explored both fields, but example’s prototyping was limited to aesthetics because it was not built on the technology that would support the final program. Example three, by contrast, did not have aesthetic fidelity. Example seven is an aesthetic prototype because it is highly polished but does not use the underlying technology. It is also partially a role prototype because it shows its functions. Example ten was also an aesthetic prototype because it did not highlight the product’s function or underlying technology. It did, however, test how the product would feel. 
+
 Nicholas Primiano: 
 
 
