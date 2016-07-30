@@ -109,3 +109,8 @@ Despite its high-quality appearance, example 7 is more of a role example. The re
 * what type of prototype is example 10, and why?
 
 Example 10 is obviously a look-and-feel prototype since students are studying how the form factor of an architect’s computer should be. Example 10 also has some characteristics of a role prototype because an architect’s interactions with the computers can be observed.
+
+***
+Olivia Hu
+
+The categories of prototypes are role, look and feel, implementation, and integration. Example 2 was made to test the interface of moving 3D objects starting from clicking to dragging to rotating, and get feedback from users. Example 3 however, was more concerned about the ability to render 3D graphics on real time technology back then and how it performed. Example 7 was in between role and look and feel because not only did it show concrete design to be able to encourage a user to relate to what it is, it also wanted to address what the purpose of the product is to users and whether or not they would want to purchase it. Example 10 was primarily look and feel because it showed exactly the size and basic design of a portable computer that a person can carry around and how it can be designed to better accommodate portability.
