@@ -134,6 +134,7 @@ Omar Dirahoui
 * https://omardir.itch.io/zombie-shooter?secret=i39Q9I0xdjxMbkWmI6e5lVqlLQ
 
 Olivia Hu
+* https://agithahime.itch.io/zombie-survival
 * https://github.com/livperspective/zombieSurvival
 
 # WEEK 3B, due July 25
