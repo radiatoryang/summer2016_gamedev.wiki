@@ -20,6 +20,13 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 5A homework, due August 3rd
+- work on your contribution to the project, as agreed by your group
+- be ready to show progress on Wednesday
+- don't merge yet, we'll talk about merging branches on Wednesday
+
+***
+
 # FINAL PROJECT: 
 make a simple local 2 player 2D game... due in 2.5 weeks (August 15) (the week after the last week of class)
 
