@@ -20,6 +20,13 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 5B homework, due August 8th
+- be ready to merge all your work in class and prepare a "feature-complete" build to playtest
+- if you don't have a feature implemented by Monday, then you are cutting it from your game
+
+***
+***
+
 # WEEK 5A homework, due August 3rd
 - work on your contribution to the project, as agreed by your group
 - be ready to show progress on Wednesday
