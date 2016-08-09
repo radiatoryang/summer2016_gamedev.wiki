@@ -20,6 +20,16 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# WEEK 6 
+PLAN FOR WEDNESDAY:
+- last round of playtests
+- brief informal presentations
+- the tyranny of the majority imposed: pizza
+- bring school-appropriate snacks or drinks to share, if you want
+
+***
+***
+
 # WEEK 5B homework, due August 8th
 - be ready to merge all your work in class and prepare a "feature-complete" build to playtest
 - if you don't have a feature implemented by Monday, then you are cutting it from your game
