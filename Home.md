@@ -21,7 +21,7 @@ STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
 # WEEK 6 
-PLAN FOR WEDNESDAY:
+PLAN FOR WEDNESDAY / LAST DAY OF CLASS:
 - last round of playtests
 - brief informal presentations
 - the tyranny of the majority imposed: pizza
