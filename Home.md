@@ -20,8 +20,8 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
-# FINAL PROJECT: 
-make a simple local 2 player 2D game... due in 2.5 weeks (August 15) (the week after the last week of class)
+# FINAL PROJECT, due August 15
+make a simple local 2 player 2D game
 
 ## group deliverable 
 - up-to-date github repo with FREQUENT COMMITS
@@ -29,7 +29,7 @@ make a simple local 2 player 2D game... due in 2.5 weeks (August 15) (the week a
 - Windows / OSX downloads on the page, and ideally a WebGL player as well
 - a 300 word "development story" written as a group, documents development decisions made as a group
 
-## individual deliverable
+## individual deliverable: SUBMIT VIA SLACK IN A PRIVATE MESSAGE TO ROBERT AND ALEXANDER
 each group member must do and document at least 1 code task, 1 design task, 1 asset task (TRY EVERYTHING; GO OUT OF YOUR COMFORT ZONE)
 - code task: which system or interaction did you code? which scripts did you work on?
 - design task: which parameters did you tune? which levels or scenes did you build?
