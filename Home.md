@@ -20,6 +20,24 @@
 STUDENTS: OK TO EDIT BELOW HERE, BUT DO NOT DELETE YOUR CLASSMATES' HOMEWORK
 ***
 
+# FINAL PROJECT: 
+make a simple local 2 player 2D game... due in 2.5 weeks (August 15) (the week after the last week of class)
+
+## group deliverable 
+- up-to-date github repo with FREQUENT COMMITS
+- publicly accessible page for the game, with 1+ screenshots and 1+ paragraph about it
+- Windows / OSX downloads on the page, and ideally a WebGL player as well
+- a 300 word "development story" written as a group, documents development decisions made as a group
+
+## individual deliverable
+each group member must do and document at least 1 code task, 1 design task, 1 asset task (TRY EVERYTHING; GO OUT OF YOUR COMFORT ZONE)
+- code task: which system or interaction did you code? which scripts did you work on?
+- design task: which parameters did you tune? which levels or scenes did you build?
+- asset task: which 2D sprites did you make? which sounds did you implement?
+
+***
+***
+
 # WEEK 6 
 PLAN FOR WEDNESDAY / LAST DAY OF CLASS:
 - last round of playtests
@@ -43,21 +61,6 @@ PLAN FOR WEDNESDAY / LAST DAY OF CLASS:
 - don't merge yet, we'll talk about merging branches on Wednesday
 
 ***
-
-# FINAL PROJECT: 
-make a simple local 2 player 2D game... due in 2.5 weeks (August 15) (the week after the last week of class)
-
-## group deliverable 
-- up-to-date github repo with FREQUENT COMMITS
-- publicly accessible page for the game, with 1+ screenshots and 1+ paragraph about it
-- Windows / OSX downloads on the page, and ideally a WebGL player as well
-- a 300 word "development story" written as a group, documents development decisions made as a group
-
-## individual deliverable
-each group member must do and document at least 1 code task, 1 design task, 1 asset task (TRY EVERYTHING; GO OUT OF YOUR COMFORT ZONE)
-- code task: which system or interaction did you code? which scripts did you work on?
-- design task: which parameters did you tune? which levels or scenes did you build?
-- asset task: which 2D sprites did you make? which sounds did you implement?
 
 ### final project groups
 - Rachel, Ryan M, Nick, Loren, Olivia
