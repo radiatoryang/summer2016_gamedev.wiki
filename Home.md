@@ -236,6 +236,7 @@ https://cuteandscary13.itch.io/midterm?secret=Lk2Eqh7mCVSiWd6pLvobBHWGqc
 https://github.com/CuteandScary13/Week2TreasureHunt
 
 Varsha
+https://ksai.itch.io/fixed-midterm
 https://github.com/ksai00/Real-Treasure-Hunt
 
 ***
