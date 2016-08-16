@@ -36,6 +36,10 @@ each group member must do and document at least 1 code task, 1 design task, 1 as
 - asset task: which 2D sprites did you make? which sounds did you implement?
 
 ***
+#bestgroup (Marcus, Mike, Yang, Brett):
+* https://mguimaraes42.itch.io/shadows-of-the-delta
+* https://github.com/mzguimaraes/ShadowsOfTheDelta
+
 ***
 
 # WEEK 6 
